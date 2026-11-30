@@ -1,10 +1,10 @@
 {
- "collecte_le": "2026-11-29",
+ "collecte_le": "2026-11-30",
  "sources": {
   "france": {
    "nom": "BDPM (ANSM · HAS · Assurance maladie)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr",
-   "telecharge_le": "2026-11-29",
+   "telecharge_le": "2026-11-30",
    "fichiers": [
     "CIS_bdpm.txt",
     "CIS_COMPO_bdpm.txt",
@@ -18,35 +18,35 @@
   "ue": {
    "nom": "EMA — rapport « Medicines » (procédure centralisée)",
    "url": "https://www.ema.europa.eu/en/medicines/download-medicine-data",
-   "telecharge_le": "2026-11-29",
+   "telecharge_le": "2026-11-30",
    "meta": {
     "total_records": 2765,
-    "timestamp": "2026-11-29T06:09:05Z"
+    "timestamp": "2026-11-30T18:03:04Z"
    },
    "ok": true
   },
   "usa": {
    "nom": "openFDA — Drugs@FDA",
    "url": "https://open.fda.gov/apis/drug/drugsfda/",
-   "telecharge_le": "2026-11-29",
+   "telecharge_le": "2026-11-30",
    "ok": true
   },
   "canada": {
    "nom": "Santé Canada — Base de données sur les produits pharmaceutiques (DPD)",
    "url": "https://www.canada.ca/fr/sante-canada/services/medicaments-produits-sante/medicaments/base-donnees-produits-pharmaceutiques.html",
-   "telecharge_le": "2026-11-29",
+   "telecharge_le": "2026-11-30",
    "ok": true
   },
   "espagne": {
    "nom": "AEMPS — CIMA (Espagne)",
    "url": "https://cima.aemps.es/cima/publico/home.html",
-   "telecharge_le": "2026-11-29",
+   "telecharge_le": "2026-11-30",
    "ok": true
   },
   "italie": {
    "nom": "AIFA — listes des médicaments de classe A et H (Italie)",
    "url": "https://www.aifa.gov.it/liste-farmaci-a-h",
-   "telecharge_le": "2026-11-29",
+   "telecharge_le": "2026-11-30",
    "dates_listes": {
     "A": "2026-07-31",
     "H": "2026-07-31"
@@ -56,7 +56,7 @@
   "suisse": {
    "nom": "Swissmedic — liste étendue des médicaments autorisés (Suisse)",
    "url": "https://www.swissmedic.ch/swissmedic/fr/home/services/listen_neu.html",
-   "telecharge_le": "2026-11-29",
+   "telecharge_le": "2026-11-30",
    "ok": true
   },
   "australie": {
@@ -1267,16 +1267,16 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=102373"
     },
     {
-     "nom": "LATANOPROST",
-     "din": "02375508",
-     "titulaire": "LABORATOIRE RIVA INC.",
+     "nom": "TARO-LATANOPROST",
+     "din": "02414287",
+     "titulaire": "TARO PHARMACEUTICALS INC",
      "statut": "Annulé avant commercialisation",
      "date_commercialisation": null,
-     "date_statut": "2016-06-13",
+     "date_statut": "2025-01-09",
      "substances": [
       "Latanoprost"
      ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=86092"
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=89894"
     },
     {
      "nom": "TEVA-LATANOPROST",
@@ -1291,30 +1291,6 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=87855"
     },
     {
-     "nom": "LATANOPROST OPHTHALMIC SOLUTION",
-     "din": "02398273",
-     "titulaire": "SANDOZ CANADA INCORPORATED",
-     "statut": "Annulé avant commercialisation",
-     "date_commercialisation": null,
-     "date_statut": "2019-08-01",
-     "substances": [
-      "Latanoprost"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=88323"
-    },
-    {
-     "nom": "TARO-LATANOPROST",
-     "din": "02414287",
-     "titulaire": "TARO PHARMACEUTICALS INC",
-     "statut": "Annulé avant commercialisation",
-     "date_commercialisation": null,
-     "date_statut": "2025-01-09",
-     "substances": [
-      "Latanoprost"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=89894"
-    },
-    {
      "nom": "BL LATANOPROST",
      "din": "02404052",
      "titulaire": "BAUSCH & LOMB INC",
@@ -1327,6 +1303,18 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=88880"
     },
     {
+     "nom": "LATANOPROST OPHTHALMIC SOLUTION",
+     "din": "02398273",
+     "titulaire": "SANDOZ CANADA INCORPORATED",
+     "statut": "Annulé avant commercialisation",
+     "date_commercialisation": null,
+     "date_statut": "2019-08-01",
+     "substances": [
+      "Latanoprost"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=88323"
+    },
+    {
      "nom": "LATANEO PF",
      "din": "02563304",
      "titulaire": "ORIMED PHARMA INC",
@@ -1337,6 +1325,18 @@
       "Latanoprost"
      ],
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=106610"
+    },
+    {
+     "nom": "LATANOPROST",
+     "din": "02375508",
+     "titulaire": "LABORATOIRE RIVA INC.",
+     "statut": "Annulé avant commercialisation",
+     "date_commercialisation": null,
+     "date_statut": "2016-06-13",
+     "substances": [
+      "Latanoprost"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=86092"
     },
     {
      "nom": "MINT-LATANOPROST",
@@ -3171,16 +3171,16 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=88498"
     },
     {
-     "nom": "JAMP BIMATOPROST",
-     "din": "02567385",
-     "titulaire": "JAMP PHARMA CORPORATION",
+     "nom": "BIMATOPROST RC",
+     "din": "02570904",
+     "titulaire": "SANIS HEALTH INC",
      "statut": "Approuvé",
      "date_commercialisation": null,
-     "date_statut": "2026-04-08",
+     "date_statut": "2026-08-19",
      "substances": [
       "Bimatoprost"
      ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=106980"
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=107301"
     },
     {
      "nom": "AG-BIMATOPROST RC",
@@ -3195,16 +3195,16 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=107224"
     },
     {
-     "nom": "BIMATOPROST RC",
-     "din": "02570904",
-     "titulaire": "SANIS HEALTH INC",
+     "nom": "JAMP BIMATOPROST",
+     "din": "02567385",
+     "titulaire": "JAMP PHARMA CORPORATION",
      "statut": "Approuvé",
      "date_commercialisation": null,
-     "date_statut": "2026-08-19",
+     "date_statut": "2026-04-08",
      "substances": [
       "Bimatoprost"
      ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=107301"
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=106980"
     },
     {
      "nom": "ZOLYMBUS",
@@ -6468,18 +6468,6 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=17270"
     },
     {
-     "nom": "BETA-TIM - 0.25% LIQ",
-     "din": "02123290",
-     "titulaire": "CIBA VISION CANADA INC",
-     "statut": "Annulé après commercialisation",
-     "date_commercialisation": "1994-12-31",
-     "date_statut": "1998-07-16",
-     "substances": [
-      "Timolol (Maléate de timolol)"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=17272"
-    },
-    {
      "nom": "ODAN-TIMOLOL",
      "din": "02010259",
      "titulaire": "ODAN LABORATORIESLTD",
@@ -6504,6 +6492,18 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=17214"
     },
     {
+     "nom": "BETA-TIM - 0.25% LIQ",
+     "din": "02123290",
+     "titulaire": "CIBA VISION CANADA INC",
+     "statut": "Annulé après commercialisation",
+     "date_commercialisation": "1994-12-31",
+     "date_statut": "1998-07-16",
+     "substances": [
+      "Timolol (Maléate de timolol)"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=17272"
+    },
+    {
      "nom": "MED TIMOLOL LIQ OPH 0.5%",
      "din": "02084325",
      "titulaire": "MEDICAN PHARMA INCORPORATED",
@@ -6516,6 +6516,18 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=18328"
     },
     {
+     "nom": "TIMOPTIC-XE",
+     "din": "02171880",
+     "titulaire": "PURDUE PHARMA",
+     "statut": "Annulé après commercialisation",
+     "date_commercialisation": "1995-12-31",
+     "date_statut": "2019-10-07",
+     "substances": [
+      "Timolol (Maléate de timolol)"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=18777"
+    },
+    {
      "nom": "SANDOZ TIMOLOL",
      "din": "02166712",
      "titulaire": "SANDOZ CANADA INCORPORATED",
@@ -6526,6 +6538,18 @@
       "Timolol (Maléate de timolol)"
      ],
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=19252"
+    },
+    {
+     "nom": "TIMOPTIC-XE",
+     "din": "02171899",
+     "titulaire": "ELVIUM LIFE SCIENCES",
+     "statut": "Commercialisé",
+     "date_commercialisation": "1995-12-31",
+     "date_statut": "2020-09-02",
+     "substances": [
+      "Timolol (Maléate de timolol)"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=18778"
     },
     {
      "nom": "MED TIMOLOL LIQ OPH 0.25%",
@@ -6550,30 +6574,6 @@
       "Timolol (Maléate de timolol)"
      ],
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=19242"
-    },
-    {
-     "nom": "TIMOPTIC-XE",
-     "din": "02171899",
-     "titulaire": "ELVIUM LIFE SCIENCES",
-     "statut": "Commercialisé",
-     "date_commercialisation": "1995-12-31",
-     "date_statut": "2020-09-02",
-     "substances": [
-      "Timolol (Maléate de timolol)"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=18778"
-    },
-    {
-     "nom": "TIMOPTIC-XE",
-     "din": "02171880",
-     "titulaire": "PURDUE PHARMA",
-     "statut": "Annulé après commercialisation",
-     "date_commercialisation": "1995-12-31",
-     "date_statut": "2019-10-07",
-     "substances": [
-      "Timolol (Maléate de timolol)"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=18777"
     },
     {
      "nom": "PMS-TIMOLOL",
@@ -6648,18 +6648,6 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=62207"
     },
     {
-     "nom": "RHOXAL-TIMOLOL 0.5%",
-     "din": "02241732",
-     "titulaire": "RHOXALPHARMA INC",
-     "statut": "Annulé après commercialisation",
-     "date_commercialisation": "2000-05-02",
-     "date_statut": "2009-11-24",
-     "substances": [
-      "Timolol (Maléate de timolol)"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=65395"
-    },
-    {
      "nom": "RHOXAL-TIMOLOL 0.25%",
      "din": "02241731",
      "titulaire": "RHOXALPHARMA INC",
@@ -6670,6 +6658,18 @@
       "Timolol (Maléate de timolol)"
      ],
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=65394"
+    },
+    {
+     "nom": "RHOXAL-TIMOLOL 0.5%",
+     "din": "02241732",
+     "titulaire": "RHOXALPHARMA INC",
+     "statut": "Annulé après commercialisation",
+     "date_commercialisation": "2000-05-02",
+     "date_statut": "2009-11-24",
+     "substances": [
+      "Timolol (Maléate de timolol)"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=65395"
     },
     {
      "nom": "RATIO-TIMOLOL MALEATE 0.25%",
@@ -6696,18 +6696,6 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=63784"
     },
     {
-     "nom": "TIMOLOL MALEATE-EX",
-     "din": "02242275",
-     "titulaire": "SANDOZ CANADA INCORPORATED",
-     "statut": "Dormant",
-     "date_commercialisation": "2003-04-30",
-     "date_statut": "2026-09-28",
-     "substances": [
-      "Timolol (Maléate de timolol)"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=65975"
-    },
-    {
      "nom": "TIMOLOL MALÉATE-EX",
      "din": "02242276",
      "titulaire": "SANDOZ CANADA INCORPORATED",
@@ -6718,6 +6706,18 @@
       "Timolol (Maléate de timolol)"
      ],
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=65976"
+    },
+    {
+     "nom": "TIMOLOL MALEATE-EX",
+     "din": "02242275",
+     "titulaire": "SANDOZ CANADA INCORPORATED",
+     "statut": "Dormant",
+     "date_commercialisation": "2003-04-30",
+     "date_statut": "2026-09-28",
+     "substances": [
+      "Timolol (Maléate de timolol)"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=65975"
     },
     {
      "nom": "APO-TIMOP GEL",
@@ -7655,18 +7655,6 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=84986"
     },
     {
-     "nom": "APO-DORZOLAMIDE",
-     "din": "02296055",
-     "titulaire": "APOTEX INC",
-     "statut": "Approuvé",
-     "date_commercialisation": null,
-     "date_statut": "2010-10-25",
-     "substances": [
-      "Dorzolamide (Chlorhydrate de dorzolamide)"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=78141"
-    },
-    {
      "nom": "DORZOLAMIDE HYDROCHLORIDE OPHTHALMIC SOLUTION",
      "din": "02395142",
      "titulaire": "BAUSCH & LOMB INC",
@@ -7677,6 +7665,18 @@
       "Dorzolamide (Chlorhydrate de dorzolamide)"
      ],
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=88026"
+    },
+    {
+     "nom": "APO-DORZOLAMIDE",
+     "din": "02296055",
+     "titulaire": "APOTEX INC",
+     "statut": "Approuvé",
+     "date_commercialisation": null,
+     "date_statut": "2010-10-25",
+     "substances": [
+      "Dorzolamide (Chlorhydrate de dorzolamide)"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=78141"
     },
     {
      "nom": "COLLYRE DE DORZOLAMIDE BP",
@@ -9257,6 +9257,18 @@
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=70066"
     },
     {
+     "nom": "DOM-BRIMONIDINE",
+     "din": "02246285",
+     "titulaire": "DOMINION PHARMACAL",
+     "statut": "Annulé avant commercialisation",
+     "date_commercialisation": null,
+     "date_statut": "2025-05-30",
+     "substances": [
+      "Tartrate de brimonidine"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=70446"
+    },
+    {
      "nom": "BRIMONIDINE OPHTHALMIC",
      "din": "02246283",
      "titulaire": "PHARMEL INC",
@@ -9270,30 +9282,6 @@
     },
     {
      "nom": "BRIMONIDINE",
-     "din": "02249456",
-     "titulaire": "PHARMASCIENCE INC",
-     "statut": "Annulé avant commercialisation",
-     "date_commercialisation": null,
-     "date_statut": "2026-07-31",
-     "substances": [
-      "Tartrate de brimonidine"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=73428"
-    },
-    {
-     "nom": "DOM-BRIMONIDINE",
-     "din": "02246285",
-     "titulaire": "DOMINION PHARMACAL",
-     "statut": "Annulé avant commercialisation",
-     "date_commercialisation": null,
-     "date_statut": "2025-05-30",
-     "substances": [
-      "Tartrate de brimonidine"
-     ],
-     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=70446"
-    },
-    {
-     "nom": "BRIMONIDINE",
      "din": "02540673",
      "titulaire": "MICRO LABS LIMITED",
      "statut": "Approuvé",
@@ -9303,6 +9291,18 @@
       "Tartrate de brimonidine"
      ],
      "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=102936"
+    },
+    {
+     "nom": "BRIMONIDINE",
+     "din": "02249456",
+     "titulaire": "PHARMASCIENCE INC",
+     "statut": "Annulé avant commercialisation",
+     "date_commercialisation": null,
+     "date_statut": "2026-07-31",
+     "substances": [
+      "Tartrate de brimonidine"
+     ],
+     "lien": "https://health-products.canada.ca/dpd-bdpp/info?lang=fre&code=73428"
     }
    ],
    "espagne": [
