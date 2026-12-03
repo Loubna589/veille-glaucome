@@ -1,0 +1,383 @@
+{
+ "debut": "2026-11-27",
+ "fin": "2026-12-03",
+ "genere_le": "2026-12-03",
+ "chiffres": {
+  "articles": 64,
+  "nouveaux_essais": 5,
+  "changements_essais": 0
+ },
+ "mode": "ia",
+ "modele": "gemini-flash-lite-latest",
+ "version_prompt": "semaine_v3",
+ "points": [
+  {
+   "titre": "Nouvel essai pour un implant de drainage",
+   "texte": "Un nouvel essai clinique évalue un implant en silicone injecté pour réduire la pression intraoculaire (pression à l'intérieur de l'œil) chez des patients atteints de glaucome réfractaire (résistant aux traitements). L'étude teste cet outil de chirurgie mini-invasive pour assurer un drainage permanent.",
+   "pourquoi": "Pour un laboratoire, cela montre le développement de nouvelles options chirurgicales sur le marché.",
+   "sources": [
+    "NCT07969442"
+   ],
+   "etiquette": "Nouvel essai",
+   "liens": [
+    {
+     "id": "NCT07969442",
+     "lien": "https://clinicaltrials.gov/study/NCT07969442",
+     "fiche": null,
+     "titre": "Compassionate Trial Evaluating the Hexiris Silicone Implant for Intraocular Pressure Reduction in Adult Patients With Refractory Glaucoma Inadequately Controlled and at Risk of Severe Visual Impairment. The Implant is Injected Into the Eye to Provide a Permanent Drainage Shunt for IOP Reduction."
+    }
+   ]
+  },
+  {
+   "titre": "Comparaison de deux techniques pour le stent XEN45",
+   "texte": "Une étude a comparé deux voies d'implantation du stent (petit tube) gélatineux XEN45 pour abaisser la pression intraoculaire (pression à l'intérieur de l'œil). L'approche par voie externe a montré une plus grande baisse de pression et moins de besoins en retouches post-opératoires.",
+   "pourquoi": "Pour les patients, cela aide à identifier les techniques chirurgicales les plus efficaces.",
+   "sources": [
+    "PMID:43104381"
+   ],
+   "etiquette": "Nouvel article",
+   "liens": [
+    {
+     "id": "PMID:43104381",
+     "lien": "https://pubmed.ncbi.nlm.nih.gov/43104381/",
+     "fiche": "fiches/43104381.html",
+     "titre": "Ab externo versus Ab interno XEN45 gel stent implantation: a systematic review and meta-analysis of comparative studies."
+    }
+   ]
+  },
+  {
+   "titre": "Laser micropulsé versus traitement médical",
+   "texte": "Un essai a comparé la trabéculoplastie au laser micropulsé à 360 degrés à un traitement médicamenteux renforcé chez des patients. Le laser a entraîné une baisse supérieure de la pression intraoculaire (pression à l'intérieur de l'œil) et a réduit le nombre de médicaments nécessaires.",
+   "pourquoi": "Pour un laboratoire, cela mesure la concurrence entre les nouvelles méthodes au laser et les médicaments.",
+   "sources": [
+    "PMID:43115439"
+   ],
+   "etiquette": "Nouvel article",
+   "liens": [
+    {
+     "id": "PMID:43115439",
+     "lien": "https://pubmed.ncbi.nlm.nih.gov/43115439/",
+     "fiche": "fiches/43115439.html",
+     "titre": "360° Micropulse laser trabeculoplasty versus medical therapy in open-angle glaucoma: a randomized trial of efficacy, safety, and anterior segment morphological changes."
+    }
+   ]
+  },
+  {
+   "titre": "Résultats chirurgicaux en cas de nanophtalmie",
+   "texte": "Une étude a analysé les résultats chirurgicaux à long terme chez des patients atteints de nanophtalmie (œil anormalement petit) suivis pour un glaucome. La pression intraoculaire (pression à l'intérieur de l'œil) a nettement baissé et la proportion de patients sans traitement a augmenté après un an.",
+   "pourquoi": "Pour les patients, cela apporte des données sur la gestion de cas complexes de glaucome.",
+   "sources": [
+    "PMID:43110108"
+   ],
+   "etiquette": "Nouvel article",
+   "liens": [
+    {
+     "id": "PMID:43110108",
+     "lien": "https://pubmed.ncbi.nlm.nih.gov/43110108/",
+     "fiche": "fiches/43110108.html",
+     "titre": "Postoperative outcomes in patients with nanophthalmos: A 15-year review at an ophthalmologic center in Mexico."
+    }
+   ]
+  },
+  {
+   "titre": "Nouveaux composés anti-inflammatoires et antiglaucomateux",
+   "texte": "Des chercheurs ont testé de nouveaux molécules pour traiter le glaucome et réduire l'inflammation chez l'animal. Plusieurs de ces composés ont montré un effet hypotensif oculaire (qui fait baisser la pression de l'œil) prolongé.",
+   "pourquoi": "Pour un laboratoire, cela représente une piste de recherche innovante pour de futurs médicaments.",
+   "sources": [
+    "PMID:43103014"
+   ],
+   "etiquette": "Nouvel article",
+   "liens": [
+    {
+     "id": "PMID:43103014",
+     "lien": "https://pubmed.ncbi.nlm.nih.gov/43103014/",
+     "fiche": "fiches/43103014.html",
+     "titre": "Discovery of new 3-arylidene-2-oxindoles with anti-inflammatory and antiglaucoma properties."
+    }
+   ]
+  }
+ ],
+ "erreur": null,
+ "selection": [
+  {
+   "id": "NCT07969442",
+   "type": "essai",
+   "titre": "Compassionate Trial Evaluating the Hexiris Silicone Implant for Intraocular Pressure Reduction in Adult Patients With Refractory Glaucoma Inadequately Controlled and at Risk of Severe Visual Impairment. The Implant is Injected Into the Eye to Provide a Permanent Drainage Shunt for IOP Reduction.",
+   "lien": "https://clinicaltrials.gov/study/NCT07969442",
+   "fiche": null,
+   "score": 5,
+   "raisons": [
+    "nouvel essai",
+    "promoteur industriel"
+   ]
+  },
+  {
+   "id": "NCT07961902",
+   "type": "essai",
+   "titre": "Eye Diseases and Vision Problems Among Prisoners at Takuapa Provincial Prison, Thailand",
+   "lien": "https://clinicaltrials.gov/study/NCT07961902",
+   "fiche": null,
+   "score": 3,
+   "raisons": [
+    "nouvel essai"
+   ]
+  },
+  {
+   "id": "NCT07962292",
+   "type": "essai",
+   "titre": "Clinical Validation of an AI-Based System for Glaucoma Screening and Diagnosis",
+   "lien": "https://clinicaltrials.gov/study/NCT07962292",
+   "fiche": null,
+   "score": 3,
+   "raisons": [
+    "nouvel essai"
+   ]
+  },
+  {
+   "id": "NCT07962487",
+   "type": "essai",
+   "titre": "Noninvasive Assessment of Intracranial Pressure Using Otoacoustic Emissions in Healthy Subjects and Glaucoma Patients",
+   "lien": "https://clinicaltrials.gov/study/NCT07962487",
+   "fiche": null,
+   "score": 3,
+   "raisons": [
+    "nouvel essai"
+   ]
+  },
+  {
+   "id": "NCT07967284",
+   "type": "essai",
+   "titre": "Systemic Autonomic Regulation and Ocular Vascular Function in Glaucoma",
+   "lien": "https://clinicaltrials.gov/study/NCT07967284",
+   "fiche": null,
+   "score": 3,
+   "raisons": [
+    "nouvel essai"
+   ]
+  },
+  {
+   "id": "PMID:43104381",
+   "type": "article",
+   "titre": "Ab externo versus Ab interno XEN45 gel stent implantation: a systematic review and meta-analysis of comparative studies.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43104381/",
+   "fiche": "fiches/43104381.html",
+   "score": 3,
+   "raisons": [
+    "article de la semaine",
+    "méta-analyse ou revue systématique"
+   ]
+  },
+  {
+   "id": "PMID:43115439",
+   "type": "article",
+   "titre": "360° Micropulse laser trabeculoplasty versus medical therapy in open-angle glaucoma: a randomized trial of efficacy, safety, and anterior segment morphological changes.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43115439/",
+   "fiche": "fiches/43115439.html",
+   "score": 3,
+   "raisons": [
+    "article de la semaine",
+    "essai clinique"
+   ]
+  },
+  {
+   "id": "PMID:43120420",
+   "type": "article",
+   "titre": "Association of early vitrectomy with improved outcomes in open globe injuries: a systematic review and meta-analysis.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43120420/",
+   "fiche": "fiches/43120420.html",
+   "score": 3,
+   "raisons": [
+    "article de la semaine",
+    "méta-analyse ou revue systématique"
+   ]
+  },
+  {
+   "id": "PMID:43110108",
+   "type": "article",
+   "titre": "Postoperative outcomes in patients with nanophthalmos: A 15-year review at an ophthalmologic center in Mexico.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43110108/",
+   "fiche": "fiches/43110108.html",
+   "score": 2,
+   "raisons": [
+    "article de la semaine",
+    "produit suivi cité : acetazolamide"
+   ]
+  },
+  {
+   "id": "PMID:43099439",
+   "type": "article",
+   "titre": "Characterizing post-operative telephone communication following glaucoma drainage device surgery: a single-center retrospective study.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43099439/",
+   "fiche": "fiches/43099439.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43099784",
+   "type": "article",
+   "titre": "Factors Influencing Short- and Long-Term Success of Transcorneal Lens Repositioning in Dogs With Anterior Lens Luxation: 93 Eyes (2007-2023).",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43099784/",
+   "fiche": "fiches/43099784.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43100531",
+   "type": "article",
+   "titre": "Interspecies differences in lamina cribrosa fiber composition and architecture might arise from differences in optic nerve head size and mechanical constraints.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43100531/",
+   "fiche": "fiches/43100531.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43100751",
+   "type": "article",
+   "titre": "Associations between structural and functional hemodynamics in the optic nerve head.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43100751/",
+   "fiche": "fiches/43100751.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43101774",
+   "type": "article",
+   "titre": "Rhegmatogenous Retinal Detachment in Eyes with Previous Congenital Cataract Surgery: Clinical Characteristics and Outcomes.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43101774/",
+   "fiche": "fiches/43101774.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43102327",
+   "type": "article",
+   "titre": "Global Burden and Inequalities of Blindness and Vision Loss From Six Eye Conditions, 1990-2021: A Secondary Analysis of Global Burden of Disease 2021.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43102327/",
+   "fiche": "fiches/43102327.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43102696",
+   "type": "article",
+   "titre": "Femtosecond laser-assisted ultrathin/nanothin DSAEK using optical coherence tomography-guided pachymetric oversizing: a retrospective case series.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43102696/",
+   "fiche": "fiches/43102696.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43102701",
+   "type": "article",
+   "titre": "Penetrating versus endothelial keratoplasty: comparative graft survival and visual outcomes in a Saudi cohort.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43102701/",
+   "fiche": "fiches/43102701.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43103014",
+   "type": "article",
+   "titre": "Discovery of new 3-arylidene-2-oxindoles with anti-inflammatory and antiglaucoma properties.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43103014/",
+   "fiche": "fiches/43103014.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43103676",
+   "type": "article",
+   "titre": "Hierarchical structure-function decoupling in primary open-angle glaucoma reveals sensorimotor and frontoparietal network coupling abnormalities: A multimodal imaging and transcriptomic study.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43103676/",
+   "fiche": "fiches/43103676.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43104091",
+   "type": "article",
+   "titre": "The impact of glaucoma surgical and laser procedures on postural variations in intraocular pressure - a systematic review.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43104091/",
+   "fiche": "fiches/43104091.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43106430",
+   "type": "article",
+   "titre": "Anatomical and Functional Outcomes Following Silicone Oil Removal: A Retrospective Analysis.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43106430/",
+   "fiche": "fiches/43106430.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43106499",
+   "type": "article",
+   "titre": "Optic nerve single-nucleus transcriptomics identifies a human-enriched astrocyte subtype associated with glaucoma genetic risk.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43106499/",
+   "fiche": "fiches/43106499.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43107275",
+   "type": "article",
+   "titre": "Corneal Patch Graft for Glaucoma Drainage Device Tube Coverage.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43107275/",
+   "fiche": "fiches/43107275.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43107373",
+   "type": "article",
+   "titre": "Patterns and Predictors of Misclassifications by Large Language Models in Multimodal Glaucoma Diagnosis.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43107373/",
+   "fiche": "fiches/43107373.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43107375",
+   "type": "article",
+   "titre": "Central Visual Field Differences between Monocular and Binocular Random Perimetry in Glaucoma.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43107375/",
+   "fiche": "fiches/43107375.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  }
+ ]
+}

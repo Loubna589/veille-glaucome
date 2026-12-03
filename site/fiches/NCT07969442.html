@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NCT07969442 — fiche essai</title><style>
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+:root{--fond:#f4f7fb;--carte:#fff;--texte:#0f1d33;--doux:#52627a;--bord:#e2e8f0;--accent:#0b4f8a;
+--ok:#146c43;--ok-fond:#e3f4ea;--att:#8a5300;--att-fond:#fdf1d8;--ver:#b42318;--ver-fond:#fdeceb;
+--reg:#3f3c9e;--reg-fond:#ecebfb;--src-fond:#f1f5f9;--mark:#fff1a8;--manque:#b42318;--turquoise:#14b8a6;}
+@media screen{:root{--fond:#03060c;--carte:#0a1220;--texte:#e8f1fb;--doux:#93a7c2;
+--bord:#17263d;--accent:#4cc9f0;--ok:#6fd6a0;--ok-fond:#12301f;--att:#f3c15e;--att-fond:#352a10;--ver:#ff9a8f;
+--ver-fond:#3a1714;--reg:#b4b2ff;--reg-fond:#24234a;--src-fond:#0d1626;--mark:#5a4d10;--manque:#ff9a8f;--turquoise:#2dd4bf;}}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);
+font:15.5px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media screen{body{background-image:radial-gradient(900px 500px at 85% -10%,rgba(76,201,240,.13),transparent 60%),
+linear-gradient(rgba(76,201,240,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(76,201,240,.045) 1px,transparent 1px);
+background-size:auto,32px 32px,32px 32px;background-attachment:fixed;color-scheme:dark}}
+:focus-visible{outline:3px solid var(--turquoise);outline-offset:2px;border-radius:6px}
+main{max-width:1000px;margin:0 auto;padding:20px 18px 64px}
+.bandeau{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;padding:6px 0 14px;color:var(--texte);text-decoration:none}
+.bandeau i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#0b4f8a,#14b8a6);display:inline-block}
+header,section{background:var(--carte);border:1px solid var(--bord);border-radius:16px;padding:20px 24px;margin:0 0 16px;
+box-shadow:0 1px 2px rgba(15,29,51,.04),0 6px 20px -8px rgba(15,29,51,.12)}
+h1{font-size:1.45rem;line-height:1.3;margin:.2em 0 .5em}h2{font-size:1.1rem;margin:0 0 .6em;color:var(--accent)}
+h3{font-size:1rem;margin:1.1em 0 .4em}.surtitre{color:var(--doux);margin:0;font-size:.9rem}
+a{color:var(--accent)}small,.def{color:var(--doux)}.def{font-size:.88rem;margin:.2em 0 .6em}
+.grille{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:12px 0 0}
+.grille dt{color:var(--doux)}.grille dd{margin:0}
+.badge{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;margin:2px 4px 2px 0;
+vertical-align:middle;background:var(--src-fond);color:var(--doux)}
+.badge.confirme{background:var(--ok-fond);color:var(--ok)}.lire-essai{margin:.7rem 0}.lire-essai small{color:var(--doux)}.bouton-lire{display:inline-block;font-weight:650;text-decoration:none;background:var(--accent);color:#fff;padding:7px 14px;border-radius:999px;margin:2px 6px 2px 0}.bouton-lire.secondaire{background:var(--src-fond);color:var(--accent);border:1px solid var(--bord);padding:4px 11px}@media screen{.bouton-lire:not(.secondaire){color:#03060c}}.signalement{margin:.6rem 0;padding:.6rem .8rem;border-radius:8px;font-size:.95rem}.signalement.retracte{background:#c0392b;color:#fff}.signalement.retracte a{color:#fff}.signalement.erratum{background:#fdebd0;color:#7e4a0b;border:1px solid #e59a3a}.badge.attente{background:var(--att-fond);color:var(--att)}
+.badge.verifier{background:var(--ver-fond);color:var(--ver)}.badge.regle{background:var(--reg-fond);color:var(--reg)}
+.rubrique{font-weight:600}.manque{color:var(--manque);font-style:italic}
+mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:3px}
+blockquote{margin:.5em 0;padding:.5em .9em;border-left:3px solid var(--bord);background:var(--src-fond);border-radius:0 6px 6px 0}
+pre{white-space:pre-wrap;font-size:.85rem;background:var(--src-fond);padding:10px;border-radius:6px}
+.defile{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.4em 0}
+th,td{border:1px solid var(--bord);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--src-fond)}
+.analyse{background:var(--src-fond);padding:6px 10px;border-radius:6px;font-size:.92rem}
+.acteurs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.acteurs>div{border:1px solid var(--bord);border-radius:8px;padding:10px 12px}.acteurs h3{margin-top:0}
+.copier{position:sticky;top:0;z-index:2;display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+background:var(--fond);padding:10px 0;margin-bottom:8px}
+button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer}
+@media screen{button{color:#10141a}}
+textarea{width:100%;min-height:260px;font:13px/1.4 ui-monospace,Consolas,monospace;background:var(--src-fond);
+color:var(--texte);border:1px solid var(--bord);border-radius:6px;padding:8px}
+details{margin:.5em 0}summary{cursor:pointer;color:var(--accent)}
+.retour{font-size:.92rem;margin:0 0 4px}
+
+.acces p{margin:.5em 0}.bouton-acces{display:inline-block;font-weight:600;background:var(--accent);color:#fff;border:0;
+border-radius:8px;padding:8px 14px;text-decoration:none;cursor:pointer;font:inherit;font-weight:600}
+.bouton-acces.secondaire{background:var(--carte);color:var(--accent);border:1.5px solid var(--accent)}
+.ref-peb{min-height:140px;margin-top:8px}
+.statut-acces{padding:8px 12px;border-radius:8px;border-left:4px solid var(--doux)}
+.statut-acces--libre{border-left-color:#2e9d5b;background:rgba(46,157,91,.10)}
+.statut-acces--payant{border-left-color:#c2553f;background:rgba(194,85,63,.10)}
+.lien-secours{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;font-weight:400;font-size:.88rem;cursor:pointer}
+@media (prefers-color-scheme:dark){.bouton-acces{color:#10141a}.bouton-acces.secondaire{color:var(--accent)}}
+
+.qualite-etude h2 small{font-weight:400;font-size:.8rem;color:var(--doux);margin-left:6px}
+.qe-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}
+.qe-force{display:inline-block;font-weight:800;border-radius:999px;padding:4px 14px;margin:0 0 8px;color:#fff;background:#64748b}
+.qe-n1,.qe-n2{background:#146c43}.qe-n3{background:#a16207}.qe-n4{background:#c2410c}.qe-n5{background:#b42318}.qe-n0{background:#4f46e5}
+.pyramide{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px;justify-items:center}
+.pyramide li{background:var(--carte-2);border:1px solid var(--bord);border-radius:6px;padding:4px 8px;font-size:.8rem;color:var(--doux);text-align:center}
+.pyramide li b{color:var(--texte);margin-right:4px}
+.pyramide .pyr-1{width:52%}.pyramide .pyr-2{width:64%}.pyramide .pyr-3{width:76%}.pyramide .pyr-4{width:88%}.pyramide .pyr-5{width:100%}
+.pyramide li.actif{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}.pyramide li.actif b{color:#fff}
+.qe-criteres{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.qe-criteres li{display:grid;grid-template-columns:22px 1fr;column-gap:6px;font-size:.9rem}
+.qe-criteres li small{grid-column:2;color:var(--doux)}
+.qe-criteres li span{font-weight:800;text-align:center}
+.qe-criteres li.oui span{color:#146c43}.qe-criteres li.non{opacity:.75}
+.qe-alerte{background:var(--att-fond);border-radius:8px;padding:6px 10px;margin:8px 0 0;font-size:.88rem}
+@media (prefers-color-scheme:dark){.pyramide li.actif{color:#0a1120}.pyramide li.actif b{color:#0a1120}.qe-criteres li.oui span{color:#6fd6a0}}
+
+@media (max-width:600px){.grille{grid-template-columns:1fr}.grille dt{margin-top:6px}header,section{padding:14px}}
+</style></head>
+<body><main>
+<a class="bandeau" href="../index.html"><i aria-hidden="true"></i>Glaucoma Intelligence</a><nav class="retour"><a href="../index.html">Accueil</a> · <a href="../etudes.html">← Essais &amp; articles</a> · <a href="../recherche.html">Rechercher</a> · <a href="../carte.html">Carte des acteurs</a> · <a href="../alertes.html">Alertes</a></nav>
+<div class="copier"><button id="bouton-copier" type="button" onclick="copierFiche()">Copier pour Claude / ChatGPT</button>
+<small>Copie une consigne + les faits de cette fiche, à coller dans votre assistant.</small></div>
+
+    <header>
+      <p class="surtitre">Fiche essai clinique · NCT07969442 · <a href="https://clinicaltrials.gov/study/NCT07969442" target="_blank" rel="noopener">voir sur ClinicalTrials.gov</a></p>
+      <h1>Compassionate Trial Evaluating the Hexiris Silicone Implant for Intraocular Pressure Reduction in Adult Patients With Refractory Glaucoma Inadequately Controlled and at Risk of Severe Visual Impairment. The Implant is Injected Into the Eye to Provide a Permanent Drainage Shunt for IOP Reduction.</h1>
+      <p><span class="badge attente">ESSAI ENREGISTRÉ — AUCUN RÉSULTAT DÉPOSÉ AU REGISTRE</span></p>
+      <p class="lire-essai"><a class="bouton-lire" href="https://clinicaltrials.gov/study/NCT07969442" target="_blank" rel="noopener">📄 Voir l’essai sur ClinicalTrials.gov (gratuit)</a> <small>Pas encore de résultats déposés : le registre montre le protocole et l’avancement.</small></p>
+      <dl class="grille">
+        <dt>Phase (déclarée)</dt><dd>Non applicable (déclaré)</dd>
+        <dt>Statut</dt><dd>Recrutement en cours</dd>
+        <dt>Type d'étude</dt><dd>Interventionnelle</dd>
+        <dt>Participants</dt><dd>10 (prévu)</dd>
+        <dt>Première publication au registre</dt><dd>2026-12-02</dd>
+        <dt>Dernière mise à jour au registre</dt><dd>2026-12-02</dd>
+        <dt>Début · fin principale</dt><dd>2026-11-03 · 2028-03-03</dd>
+        <dt>Détecté par l'outil le</dt><dd>2026-12-03 · 0 modification(s) repérée(s) depuis</dd>
+      </dl>
+      <p class="rubriques"><strong>Rubrique :</strong> <span class="rubrique">Dispositifs et chirurgie</span> <small>bras expérimental de type DEVICE déclaré au registre : Hexiris MIGS (micro-invasive glaucoma surgery) injector and an implant (shunt)</small> <span class="badge regle">classement automatique — règles dans config/rubriques.ini</span></p>
+    </header>
+<section><h2>Résumé et classification (IA) <span class="badge verifier">Généré par IA, non vérifié</span></h2><ul><li>Evaluer l'innocuité, la faisabilité et l'effet de réduction de la pression intraoculaire de l'implant Hexiris chez des patients atteints de glaucome réfractaire.</li><li>Il s'agit d'une étude interventionnelle évaluant un implant en silicone injecté pour un drainage permanent, réalisé en clinique ou au bloc opératoire.</li><li>Résultat non précisé dans le résumé</li></ul><p><strong>Catégorie : Dispositif</strong> — L'étude évalue la sécurité, la faisabilité et l'effet de l'implant Hexiris Silicone Implant et du dispositif MIGS.</p><p><small>Modèle gemini-flash-lite-latest · prompt resume_classification_v1 · le 2026-12-03 · statut : non_verifie · à partir du titre et du résumé de la source uniquement.</small></p></section><section><h2>Question étudiée <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><strong>Titre officiel :</strong> A Multicenter, Compassionate Adaptive Clinical Study Evaluating the Safety and Performance of the MIGS Silicone Implant for Intraocular Pressure Reduction in Patients With no Alternative Treatment for Refractory Glaucoma</p><blockquote lang="en">It is an interventional study for the treatment of refractory glaucoma inadequately controlled on maximum tolerated medical therapy and who are at risk of severe visual impairment. The goal of this clinical trial is to assess the safety, feasibility, and intraocular pressure (IOP)-lowering effect of the Hexiris MIGS device, bleb-forming silicone implant, in patients with no alternative treatment for Refractory Glaucoma. It will also learn about the performance and safety of the device when implanted at the slit-lamp in a clinic or in an operating room. The main question it aims to answer is: Does the Hexiris MIGS lower the IOP in participants and prevent severe visual impairment? Once treated with the MIGS device, patients will return the next day, 1 week later and 1, 2, 3, 6, 9 and 12 months later. During these follow-up visits, the ophthalmologist will examine the eye and take measurements of the intraocular pressure.</blockquote></section><section><h2>Traitement ou technologie, et comparateur <span class="badge source">Registre ClinicalTrials.gov</span><span class="badge confirme">rôles CONFIRMÉS : type de bras déclaré au registre</span></h2><div class="defile"><table><thead><tr><th>Bras</th><th>Rôle déclaré</th><th>Interventions</th><th>Description (registre)</th></tr></thead><tbody><tr><td><strong>treatment with Hexiris MIGS</strong></td><td>Expérimental (traitement étudié)</td><td>Device: Hexiris MIGS (micro-invasive glaucoma surgery) injector and an implant (shunt)</td><td><small lang="en">At the day of surgery, patients will undergo a surgical procedure called Minimally invasive glaucoma surgery (MIGS) which involves implanting a tube-like device under the skin of your eye globe, aimed at draining the fluid and lowering the pressure inside your eye. The procedures will be performed in the Operating Room (OR) or at the slit lamp at the doctor's clinic under local anaesthesia and should take around 10-20 minutes to complete.
+
+The implant is meant to stay in the eye and keep the pressure low. In some cases, the implant might be removed through a simple procedure at the doctor's office. If the implant moves after implantation, the doctor might readjust its location.
+
+All participants will receive mitomycin injection (0.02% - 0.04%). MMC is a drug commonly used to help prevent scarring in the eye.</small></td></tr></tbody></table></div></section><section><h2>Type d'étude <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li>Type : Interventionnelle · phase déclarée : Non applicable (déclaré)</li><li>Répartition : sans objet (un seul groupe)</li><li>Modèle : groupe unique</li><li>Insu : ouvert (sans insu)</li><li>But principal : traitement</li></ul></section><section><h2>Population et participants <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li>Conditions déclarées : Primary Open Angle Glaucoma (POAG), Pseudoexfoliation Glaucoma, Pigmentary Glaucoma, Secondary Glaucoma</li><li>Âge : 18 Years → max. non rapporté</li><li>Sexe : tous</li><li>Volontaires sains acceptés : non</li><li>Nombre de participants : <mark>10 (prévu)</mark></li></ul><details><summary>Critères d'inclusion et d'exclusion (texte du registre)</summary><pre lang="en">Inclusion Criteria:
+
+* All participants must meet ALL of the following criteria:
+
+  1. Age ≥ 18 years.
+  2. Diagnosis of glaucoma, including primary open-angle glaucoma, pseudoexfoliative glaucoma, pigmentary glaucoma, or secondary glaucoma including controlled neovascular glaucoma (see Section 3 for NVG-specific conditions).
+  3. Evidence of uncontrolled disease defined by at least one of the following:
+
+     * Intraocular pressure (IOP) ≥ 18 mmHg despite maximally tolerated medical therapy,
+     * Documented intolerance or contraindication to medical therapy,
+     * Documented structural or functional progression (visual field and/or OCT) consistent with glaucomatous deterioration.
+  4. Patient at risk of clinically significant visual impairment, based on at least one of the following:
+
+     * Documented disease progression,
+     * IOP above individualized target,
+     * Advanced disease with risk of further visual loss.
+  5. Presence of at least one quadrant with mobile, non-scarred conjunctiva suitable for implantation.
+  6. Ability to understand, provide informed consent, and comply with follow-up requirements.
+  7. Eligibility requires documented absence of reasonable approved therapeutic alternatives, as assessed by the qualified investigator and confirmed by the Independent Clinical Safety Review (ICSR) panel.
+
+In addition to the inclusion criteria above, participants must meet at least ONE of the following three pathways. These pathways are mutually independent - a patient qualifies through a single pathway, not all three. The ICSR panel determines which pathway applies for each individual patient and provides unanimous approval before enrollment proceeds.
+
+Pathway A - Failure of Prior Approved Surgical Intervention
+
+Prior failure or inadequate response to at least one of the following approved surgical interventions, with persistent uncontrolled IOP or documented disease progression despite the intervention:
+
+* Trabeculectomy
+* Glaucoma drainage device (Ahmed valve, Baerveldt implant, Molteno3)
+* XEN Gel Stent
+* PRESERFLO MicroShunt
+* Kahook Dual Blade (KDB) or other trabecular-based MIGS
+* iStent, Hydrus, or other trabecular bypass device
+* Canaloplasty (iTrack or equivalent) Failure of any single intervention from this list is sufficient. Failure of multiple interventions is not required.
+
+Pathway B - Not a Candidate for Operating Room Surgery
+
+The patient is not a candidate for OR-based surgery, defined by at least one of the following:
+
+* Significant systemic comorbidities (e.g., cardiovascular, pulmonary, or other conditions) increasing surgical risk to an unacceptable level,
+* Contraindication to general or regional anesthesia,
+* Documented inability to tolerate perioperative medications required for OR-based procedures,
+* Physician-documented determination that operating room surgery presents excessive risk for the individual patient.
+
+Note: Every currently licensed subconjunctival glaucoma drainage device in Canada (Ahmed, Baerveldt, Molteno, PRESERFLO, XEN) requires implantation in an operating room. For patients who cannot undergo OR-based surgery, these devices are unavailable. The slit-lamp delivery capability of the MIGS 2.0 is the only pathway by which these patients can receive a subconjunctival drainage intervention.
+
+Pathway C - Lack of Timely Access to Operating Room The patient cannot access an operating room within a medically appropriate timeframe as determined by documented clinical risk (e.g., progressive disease or uncontrolled IOP), AND there is documented risk of disease progression (increasing IOP, worsening visual field, or optic nerve changes) such that the delay poses a threat of irreversible visual impairment.
+
+The qualified investigator must document the nature of the access limitation and the clinical rationale for urgency in the case report form.
+
+Special Condition - Controlled Neovascular Glaucoma
+
+Patients with neovascular glaucoma may be included ONLY if all of the following conditions are met:
+
+* Prior treatment with panretinal photocoagulation (PRP) and/or intravitreal anti-VEGF therapy,
+* No active anterior segment neovascularization or active bleeding,
+* No uncontrolled intraocular inflammation,
+* Eye is clinically stable as determined by the qualified investigator.
+
+Exclusion Criteria:
+
+* No individuals enrolled in the trial shall meet any of the exclusion criteria stated below:
+
+  * Active ocular infection or uncontrolled inflammation.
+  * Uncontrolled neovascular glaucoma (active rubeosis iridis or active anterior segment bleeding).
+  * Ocular conditions that would confound outcome assessment or compromise safety, including severe corneal disease (e.g., corneal decompensation, advanced Fuchs dystrophy), severe ocular surface disease, or structural abnormalities preventing safe implantation.
+  * Eyes with no meaningful visual potential (defined as no light perception, or as determined by the qualified investigator with documented rationale).
+  * Patients unable to comply with postoperative follow-up or treatment instructions.
+  * Pregnancy or breastfeeding.
+  * Women of childbearing age who are unwilling to use reliable method of contraception for the duration of the study and an additional 3 months after the study.
+
+Reliable contraceptive methods are:
+
+* Hormonal methods and the intrauterine device (IUD) that should be in use at least 30 days prior to first drug administration.
+* Barrier methods must be in use at least 14 days prior to study drug administration.
+* Your male partner vasectomy must be completed 3 months prior to first study drug administration or a sperm count of 0 should be confirmed.
+
+  * Presence of intraocular silicone oil or vitreous in the anterior chamber</pre></details></section><section><h2>Critères évalués (tels que déclarés) <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li><strong>Principal :</strong> Intraocular pressure lowering <small>[change from baseline to Month 6.]</small></li><li>Secondaire : Bleb morphology and stability. <small>[at week 1 and Months 1, 2, 3, 6, 9 and 12.]</small></li><li>Secondaire : Complications <small>[at day 0 and 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]</small></li><li>Secondaire : Greater or equal to 20% reduction in intraocular pressure (IOP) <small>[change from baseline to Months 6 and 12.]</small></li><li>Secondaire : Surgical success <small>[at Month 12]</small></li><li>Secondaire : concomitant glaucoma medications <small>[change from baseline at week 1 and Months 1, 2, 3, 6, 9 and 12.]</small></li><li>Secondaire : Corneal thickness <small>[change from baseline to Month 6.]</small></li><li>Secondaire : Patients requiring mitomycin anti-scarring adjunct injection after surgery. <small>[at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]</small></li><li>Secondaire : Number of anti-scarring adjuncts injections needed post op per patient. <small>[at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]</small></li><li>Secondaire : at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12. <small>[day of surgery and at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]</small></li></ul></section><section><h2>Résultats disponibles <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><span class="manque">Aucun résultat n'est déposé au registre à ce jour. Statut actuel : Recrutement en cours.</span></p></section><section><h2>Données de tolérance <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><span class="manque">Non disponibles : aucun résultat déposé au registre</span></p></section><section><h2>Publications liées <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li><span class="manque">Aucune publication liée identifiée</span></li></ul></section><section><h2>Promoteur, financeur et affiliations <span class="badge source">Registre ClinicalTrials.gov</span></h2><div class="acteurs">
+      <div><h3>Promoteur</h3><p class="def">Organisme responsable de l'essai, déclaré au registre.</p>
+        <p><strong>Hexiris Inc</strong> (industriel)</p>
+        <p>Collaborateurs déclarés : aucun déclaré</p></div>
+      <div><h3>Financeur</h3><p class="def">Organisme qui finance la recherche.</p>
+        <p><span class="manque">Non déclaré séparément dans le registre.</span> Le promoteur n'est pas présenté ici comme financeur : le registre ne le précise pas.</p></div>
+      <div><h3>Affiliations</h3><p class="def">Établissement des responsables de l'étude.</p>
+        <p><span class="manque">Aucun responsable déclaré au registre</span></p></div>
+    </div></section>
+<section><h2>Ce qui manque <span class="badge regle">calculé par l'outil</span></h2><ul><li>résultats (aucun résultat déposé au registre)</li><li>données de tolérance</li><li>publication liée</li><li>responsables de l'étude et leur affiliation</li></ul></section>
+<section><h2>Limites, intérêt pour la veille marketing, à retenir <span class="badge attente">non produit par l'outil</span></h2><p><span class="manque">Non rédigé automatiquement : les données extraites ne suffisent pas à produire une analyse fiable sans interprétation. Utilisez le bouton « Copier pour Claude / ChatGPT » pour obtenir une proposition, à vérifier.</span></p></section>
+<section><details><summary>Voir le texte copié par le bouton</summary>
+<textarea id="a-copier" readonly>Tu es assistant de veille scientifique sur le glaucome. À partir UNIQUEMENT des informations ci-dessous, rédige en français une fiche de synthèse avec ces rubriques :
+1. Question étudiée
+2. Traitement ou technologie
+3. Type d&#x27;étude
+4. Population et nombre de participants
+5. Comparateur
+6. Critères évalués
+7. Principaux résultats chiffrés (recopie les valeurs exactes et indique leur source)
+8. Données de tolérance
+9. Limites
+10. Intérêt potentiel pour une veille marketing — présenté comme une INTERPRÉTATION, séparé des faits
+11. À retenir (une phrase)
+
+Règles :
+- N&#x27;invente rien. Si une information manque, écris « non rapporté ».
+- Distingue un essai simplement enregistré, un protocole, des résultats déposés dans un registre et une publication de résultats.
+- Si la source est seulement le résumé d&#x27;un article, indique que la synthèse repose uniquement sur ce résumé.
+- Les rôles « suggérés » (traitement étudié / comparateur) sont à vérifier dans le texte source.
+- Ne confonds pas promoteur d&#x27;essai, financeur et affiliation des auteurs.
+- Termine par la liste des points à vérifier.
+
+=== INFORMATIONS ===
+SOURCE : registre ClinicalTrials.gov, essai NCT07969442 — https://clinicaltrials.gov/study/NCT07969442
+NIVEAU DE PREUVE : essai enregistré, AUCUN résultat déposé au registre
+Titre : Compassionate Trial Evaluating the Hexiris Silicone Implant for Intraocular Pressure Reduction in Adult Patients With Refractory Glaucoma Inadequately Controlled and at Risk of Severe Visual Impairment. The Implant is Injected Into the Eye to Provide a Permanent Drainage Shunt for IOP Reduction.
+Titre officiel : A Multicenter, Compassionate Adaptive Clinical Study Evaluating the Safety and Performance of the MIGS Silicone Implant for Intraocular Pressure Reduction in Patients With no Alternative Treatment for Refractory Glaucoma
+Phase déclarée : Non applicable (déclaré) · Statut : Recrutement en cours · Type : Interventionnelle
+Promoteur (déclaré) : Hexiris Inc (INDUSTRY) · Collaborateurs : aucun
+Financeur : non déclaré séparément dans le registre
+Participants : 10 (prévu) · Conditions : Primary Open Angle Glaucoma (POAG), Pseudoexfoliation Glaucoma, Pigmentary Glaucoma, Secondary Glaucoma
+Plan : {&#x27;but_principal&#x27;: &#x27;TREATMENT&#x27;, &#x27;insu&#x27;: &#x27;NONE&#x27;, &#x27;insu_description&#x27;: None, &#x27;insu_pour&#x27;: None, &#x27;modele&#x27;: &#x27;SINGLE_GROUP&#x27;, &#x27;modele_observationnel&#x27;: None, &#x27;repartition&#x27;: &#x27;NA&#x27;}
+Bras (rôle déclaré) :
+  - treatment with Hexiris MIGS [EXPERIMENTAL] : Device: Hexiris MIGS (micro-invasive glaucoma surgery) injector and an implant (shunt)
+Critères principaux : Intraocular pressure lowering [change from baseline to Month 6.]
+Critères secondaires : Bleb morphology and stability. [at week 1 and Months 1, 2, 3, 6, 9 and 12.]; Complications [at day 0 and 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]; Greater or equal to 20% reduction in intraocular pressure (IOP) [change from baseline to Months 6 and 12.]; Surgical success [at Month 12]; concomitant glaucoma medications [change from baseline at week 1 and Months 1, 2, 3, 6, 9 and 12.]; Corneal thickness [change from baseline to Month 6.]; Patients requiring mitomycin anti-scarring adjunct injection after surgery. [at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]; Number of anti-scarring adjuncts injections needed post op per patient. [at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]; at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12. [day of surgery and at Day 1, week 1 and Months 1, 2, 3, 6, 9 and 12.]
+
+DESCRIPTION (registre, texte source) :
+It is an interventional study for the treatment of refractory glaucoma inadequately controlled on maximum tolerated medical therapy and who are at risk of severe visual impairment. The goal of this clinical trial is to assess the safety, feasibility, and intraocular pressure (IOP)-lowering effect of the Hexiris MIGS device, bleb-forming silicone implant, in patients with no alternative treatment for Refractory Glaucoma. It will also learn about the performance and safety of the device when implanted at the slit-lamp in a clinic or in an operating room. The main question it aims to answer is: Does the Hexiris MIGS lower the IOP in participants and prevent severe visual impairment? Once treated with the MIGS device, patients will return the next day, 1 week later and 1, 2, 3, 6, 9 and 12 months later. During these follow-up visits, the ophthalmologist will examine the eye and take measurements of the intraocular pressure.
+
+RÉSULTATS : aucun résultat déposé au registre.</textarea></details></section>
+<p><small>Fiche générée le 2026-12-03 05:31 par Glaucoma Intelligence. Extraits des sources en langue originale.</small></p>
+</main><script>
+function copierFiche(){
+  var zone=document.getElementById('a-copier'), bouton=document.getElementById('bouton-copier');
+  function fait(){bouton.textContent='Copié ✓ — collez dans Claude ou ChatGPT';setTimeout(function(){bouton.textContent='Copier pour Claude / ChatGPT'},3000);}
+  function secours(){zone.parentElement.open=true;zone.select();try{document.execCommand('copy');fait();}
+    catch(err){bouton.textContent='Sélectionnez le texte ci-dessous puis Ctrl+C';}}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(zone.value).then(fait,secours);}else{secours();}
+}
+
+function demanderBU(b){
+  var ref=(b.parentElement.querySelector('.ref-peb')||b.parentElement.parentElement.querySelector('.ref-peb')).value, url=b.getAttribute('data-url'), libelle=b.textContent;
+  function fini(ok){b.textContent=ok?'Référence copiée ✓':'Copiez la référence ci-dessous';
+    if(!ok){var t=b.parentElement.querySelector('.ref-peb');t.hidden=false;t.select();}
+    if(url){window.open(url,'_blank','noopener');}else{b.textContent+=' — ouvrez l’onglet « Demande PEB » du catalogue de la BU';}
+    setTimeout(function(){b.textContent=libelle},6000);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(ref).then(function(){fini(true)},function(){fini(false)});}
+  else{fini(false);}
+}
+</script></body></html>
