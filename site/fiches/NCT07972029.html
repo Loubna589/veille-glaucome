@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NCT07972029 — fiche essai</title><style>
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+:root{--fond:#f4f7fb;--carte:#fff;--texte:#0f1d33;--doux:#52627a;--bord:#e2e8f0;--accent:#0b4f8a;
+--ok:#146c43;--ok-fond:#e3f4ea;--att:#8a5300;--att-fond:#fdf1d8;--ver:#b42318;--ver-fond:#fdeceb;
+--reg:#3f3c9e;--reg-fond:#ecebfb;--src-fond:#f1f5f9;--mark:#fff1a8;--manque:#b42318;--turquoise:#14b8a6;}
+@media screen{:root{--fond:#03060c;--carte:#0a1220;--texte:#e8f1fb;--doux:#93a7c2;
+--bord:#17263d;--accent:#4cc9f0;--ok:#6fd6a0;--ok-fond:#12301f;--att:#f3c15e;--att-fond:#352a10;--ver:#ff9a8f;
+--ver-fond:#3a1714;--reg:#b4b2ff;--reg-fond:#24234a;--src-fond:#0d1626;--mark:#5a4d10;--manque:#ff9a8f;--turquoise:#2dd4bf;}}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);
+font:15.5px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media screen{body{background-image:radial-gradient(900px 500px at 85% -10%,rgba(76,201,240,.13),transparent 60%),
+linear-gradient(rgba(76,201,240,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(76,201,240,.045) 1px,transparent 1px);
+background-size:auto,32px 32px,32px 32px;background-attachment:fixed;color-scheme:dark}}
+:focus-visible{outline:3px solid var(--turquoise);outline-offset:2px;border-radius:6px}
+main{max-width:1000px;margin:0 auto;padding:20px 18px 64px}
+.bandeau{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;padding:6px 0 14px;color:var(--texte);text-decoration:none}
+.bandeau i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#0b4f8a,#14b8a6);display:inline-block}
+header,section{background:var(--carte);border:1px solid var(--bord);border-radius:16px;padding:20px 24px;margin:0 0 16px;
+box-shadow:0 1px 2px rgba(15,29,51,.04),0 6px 20px -8px rgba(15,29,51,.12)}
+h1{font-size:1.45rem;line-height:1.3;margin:.2em 0 .5em}h2{font-size:1.1rem;margin:0 0 .6em;color:var(--accent)}
+h3{font-size:1rem;margin:1.1em 0 .4em}.surtitre{color:var(--doux);margin:0;font-size:.9rem}
+a{color:var(--accent)}small,.def{color:var(--doux)}.def{font-size:.88rem;margin:.2em 0 .6em}
+.grille{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:12px 0 0}
+.grille dt{color:var(--doux)}.grille dd{margin:0}
+.badge{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;margin:2px 4px 2px 0;
+vertical-align:middle;background:var(--src-fond);color:var(--doux)}
+.badge.confirme{background:var(--ok-fond);color:var(--ok)}.lire-essai{margin:.7rem 0}.lire-essai small{color:var(--doux)}.bouton-lire{display:inline-block;font-weight:650;text-decoration:none;background:var(--accent);color:#fff;padding:7px 14px;border-radius:999px;margin:2px 6px 2px 0}.bouton-lire.secondaire{background:var(--src-fond);color:var(--accent);border:1px solid var(--bord);padding:4px 11px}@media screen{.bouton-lire:not(.secondaire){color:#03060c}}.signalement{margin:.6rem 0;padding:.6rem .8rem;border-radius:8px;font-size:.95rem}.signalement.retracte{background:#c0392b;color:#fff}.signalement.retracte a{color:#fff}.signalement.erratum{background:#fdebd0;color:#7e4a0b;border:1px solid #e59a3a}.badge.attente{background:var(--att-fond);color:var(--att)}
+.badge.verifier{background:var(--ver-fond);color:var(--ver)}.badge.regle{background:var(--reg-fond);color:var(--reg)}
+.rubrique{font-weight:600}.manque{color:var(--manque);font-style:italic}
+mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:3px}
+blockquote{margin:.5em 0;padding:.5em .9em;border-left:3px solid var(--bord);background:var(--src-fond);border-radius:0 6px 6px 0}
+pre{white-space:pre-wrap;font-size:.85rem;background:var(--src-fond);padding:10px;border-radius:6px}
+.defile{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.4em 0}
+th,td{border:1px solid var(--bord);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--src-fond)}
+.analyse{background:var(--src-fond);padding:6px 10px;border-radius:6px;font-size:.92rem}
+.acteurs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.acteurs>div{border:1px solid var(--bord);border-radius:8px;padding:10px 12px}.acteurs h3{margin-top:0}
+.copier{position:sticky;top:0;z-index:2;display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+background:var(--fond);padding:10px 0;margin-bottom:8px}
+button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer}
+@media screen{button{color:#10141a}}
+textarea{width:100%;min-height:260px;font:13px/1.4 ui-monospace,Consolas,monospace;background:var(--src-fond);
+color:var(--texte);border:1px solid var(--bord);border-radius:6px;padding:8px}
+details{margin:.5em 0}summary{cursor:pointer;color:var(--accent)}
+.retour{font-size:.92rem;margin:0 0 4px}
+
+.acces p{margin:.5em 0}.bouton-acces{display:inline-block;font-weight:600;background:var(--accent);color:#fff;border:0;
+border-radius:8px;padding:8px 14px;text-decoration:none;cursor:pointer;font:inherit;font-weight:600}
+.bouton-acces.secondaire{background:var(--carte);color:var(--accent);border:1.5px solid var(--accent)}
+.ref-peb{min-height:140px;margin-top:8px}
+.statut-acces{padding:8px 12px;border-radius:8px;border-left:4px solid var(--doux)}
+.statut-acces--libre{border-left-color:#2e9d5b;background:rgba(46,157,91,.10)}
+.statut-acces--payant{border-left-color:#c2553f;background:rgba(194,85,63,.10)}
+.lien-secours{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;font-weight:400;font-size:.88rem;cursor:pointer}
+@media (prefers-color-scheme:dark){.bouton-acces{color:#10141a}.bouton-acces.secondaire{color:var(--accent)}}
+
+.qualite-etude h2 small{font-weight:400;font-size:.8rem;color:var(--doux);margin-left:6px}
+.qe-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}
+.qe-force{display:inline-block;font-weight:800;border-radius:999px;padding:4px 14px;margin:0 0 8px;color:#fff;background:#64748b}
+.qe-n1,.qe-n2{background:#146c43}.qe-n3{background:#a16207}.qe-n4{background:#c2410c}.qe-n5{background:#b42318}.qe-n0{background:#4f46e5}
+.pyramide{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px;justify-items:center}
+.pyramide li{background:var(--carte-2);border:1px solid var(--bord);border-radius:6px;padding:4px 8px;font-size:.8rem;color:var(--doux);text-align:center}
+.pyramide li b{color:var(--texte);margin-right:4px}
+.pyramide .pyr-1{width:52%}.pyramide .pyr-2{width:64%}.pyramide .pyr-3{width:76%}.pyramide .pyr-4{width:88%}.pyramide .pyr-5{width:100%}
+.pyramide li.actif{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}.pyramide li.actif b{color:#fff}
+.qe-criteres{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.qe-criteres li{display:grid;grid-template-columns:22px 1fr;column-gap:6px;font-size:.9rem}
+.qe-criteres li small{grid-column:2;color:var(--doux)}
+.qe-criteres li span{font-weight:800;text-align:center}
+.qe-criteres li.oui span{color:#146c43}.qe-criteres li.non{opacity:.75}
+.qe-alerte{background:var(--att-fond);border-radius:8px;padding:6px 10px;margin:8px 0 0;font-size:.88rem}
+@media (prefers-color-scheme:dark){.pyramide li.actif{color:#0a1120}.pyramide li.actif b{color:#0a1120}.qe-criteres li.oui span{color:#6fd6a0}}
+
+@media (max-width:600px){.grille{grid-template-columns:1fr}.grille dt{margin-top:6px}header,section{padding:14px}}
+</style></head>
+<body><main>
+<a class="bandeau" href="../index.html"><i aria-hidden="true"></i>Glaucoma Intelligence</a><nav class="retour"><a href="../index.html">Accueil</a> · <a href="../etudes.html">← Essais &amp; articles</a> · <a href="../recherche.html">Rechercher</a> · <a href="../carte.html">Carte des acteurs</a> · <a href="../alertes.html">Alertes</a></nav>
+<div class="copier"><button id="bouton-copier" type="button" onclick="copierFiche()">Copier pour Claude / ChatGPT</button>
+<small>Copie une consigne + les faits de cette fiche, à coller dans votre assistant.</small></div>
+
+    <header>
+      <p class="surtitre">Fiche essai clinique · NCT07972029 · <a href="https://clinicaltrials.gov/study/NCT07972029" target="_blank" rel="noopener">voir sur ClinicalTrials.gov</a></p>
+      <h1>PRO-252 Versus Krytantek Ofteno® PF in Participants With Primary Open-Angle Glaucoma and/or Ocular Hypertension</h1>
+      <p><span class="badge attente">ESSAI ENREGISTRÉ — AUCUN RÉSULTAT DÉPOSÉ AU REGISTRE</span></p>
+      <p class="lire-essai"><a class="bouton-lire" href="https://clinicaltrials.gov/study/NCT07972029" target="_blank" rel="noopener">📄 Voir l’essai sur ClinicalTrials.gov (gratuit)</a> <small>Pas encore de résultats déposés : le registre montre le protocole et l’avancement.</small></p>
+      <dl class="grille">
+        <dt>Phase (déclarée)</dt><dd>Phase 3</dd>
+        <dt>Statut</dt><dd>Pas encore en recrutement</dd>
+        <dt>Type d'étude</dt><dd>Interventionnelle</dd>
+        <dt>Participants</dt><dd>42 (prévu)</dd>
+        <dt>Première publication au registre</dt><dd>2026-12-03</dd>
+        <dt>Dernière mise à jour au registre</dt><dd>2026-12-03</dd>
+        <dt>Début · fin principale</dt><dd>2026-11-30 · 2028-01-30</dd>
+        <dt>Détecté par l'outil le</dt><dd>2026-12-04 · 0 modification(s) repérée(s) depuis</dd>
+      </dl>
+      <p class="rubriques"><strong>Rubrique :</strong> <span class="rubrique">Médicaments</span> <small>bras expérimental de type DRUG déclaré au registre : PRO-252; bras expérimental de type DRUG déclaré au registre : Krytantek Ofteno® PF</small> <span class="badge regle">classement automatique — règles dans config/rubriques.ini</span></p>
+    </header>
+<section><h2>Résumé et classification (IA) <span class="badge verifier">Généré par IA, non vérifié</span></h2><ul><li>Evaluer l'efficacité, la sécurité et la tolérance de la solution ophtalmique PRO-252 par rapport à Krytantek Ofteno® PF.</li><li>Essai clinique de phase III, randomisé, en simple aveugle, croisé, mené auprès de 42 participants atteints de glaucome primitif à angle ouvert et/ou d'hypertension oculaire.</li><li>Résultat non précisé dans le résumé</li></ul><p><strong>Catégorie : Traitement médicamenteux</strong> — L'étude évalue l'efficacité de solutions ophtalmiques (PRO-252 et Krytantek Ofteno® PF) chez des participants.</p><p><small>Modèle gemini-flash-lite-latest · prompt resume_classification_v1 · le 2026-12-04 · statut : non_verifie · à partir du titre et du résumé de la source uniquement.</small></p></section><section><h2>Question étudiée <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><strong>Titre officiel :</strong> A Phase III, Randomized, Single-Masked, Crossover, Non-Inferiority Clinical Study to Evaluate the Efficacy, Safety, and Tolerability of PRO-252 Ophthalmic Solution Versus Krytantek Ofteno® PF in Participants With Primary Open-Angle Glaucoma and/or Ocular Hypertension</p><blockquote lang="en">Phase III, randomized, single-blind, crossover, non-inferiority clinical trial designed to evaluate the efficacy, safety, and tolerability of PRO-252 ophthalmic solution versus Krytantek Ofteno® PF in participants with primary open-angle glaucoma and/or ocular hypertension.
+
+The study will enroll 42 participants diagnosed with primary open-angle glaucoma and/or ocular hypertension. Participants will be randomized in a 1:1 ratio to one of two treatment sequences (AB or BA), receiving both treatments and serving as their own controls.
+
+Treatment will consist of instilling one drop onto the ocular surface of the study eye over a 30-day period for each assigned treatment sequence (AB or BA). Participants will self-administer the study products at home according to the instructions provided by the principal investigator or designated study personnel.
+
+The study will be conducted at ophthalmology centers in Mexico and will include male and female participants aged 18 years or older who meet the established inclusion and exclusion criteria.</blockquote></section><section><h2>Traitement ou technologie, et comparateur <span class="badge source">Registre ClinicalTrials.gov</span><span class="badge confirme">rôles CONFIRMÉS : type de bras déclaré au registre</span></h2><div class="defile"><table><thead><tr><th>Bras</th><th>Rôle déclaré</th><th>Interventions</th><th>Description (registre)</th></tr></thead><tbody><tr><td><strong>PRO-252 - Krytantek Ofteno® PF</strong></td><td>Expérimental (traitement étudié)</td><td>Drug: PRO-252<br>Drug: Krytantek Ofteno® PF</td><td><small lang="en">Participants randomized to this sequence will receive PRO-252 ophthalmic solution for 30 days, followed by Krytantek Ofteno® PF for 30 days. Each treatment will be administered to the study eye.</small></td></tr><tr><td><strong>Krytantek Ofteno® PF - PRO-252</strong></td><td>Expérimental (traitement étudié)</td><td>Drug: PRO-252<br>Drug: Krytantek Ofteno® PF</td><td><small lang="en">Participants randomized to this sequence will receive Krytantek Ofteno® PF for 30 days, followed by PRO-252 ophthalmic solution for 30 days. Each treatment will be administered to the study eye.</small></td></tr></tbody></table></div></section><section><h2>Type d'étude <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li>Type : Interventionnelle · phase déclarée : Phase 3</li><li>Répartition : randomisée</li><li>Modèle : croisé</li><li>Insu : simple insu <small>(INVESTIGATOR)</small></li><li>But principal : traitement</li></ul></section><section><h2>Population et participants <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li>Conditions déclarées : Glaucoma Open-Angle, Glaucoma, Ocular Hypertension</li><li>Âge : 18 Years → max. non rapporté</li><li>Sexe : tous</li><li>Volontaires sains acceptés : non</li><li>Nombre de participants : <mark>42 (prévu)</mark></li></ul><details><summary>Critères d'inclusion et d'exclusion (texte du registre)</summary><pre lang="en">Inclusion Criteria:
+
+* Age ≥ 18 years.
+* Participants of either sex.
+* Diagnosis of ocular hypertension (OHT) and/or primary open-angle glaucoma (POAG), classified as having mild, moderate, or severe glaucomatous damage. Participants must have been using Krytantek Ofteno® or Krytantek Ofteno® PF in the eye to be included in the study for at least two months prior to enrollment and must be within the target intraocular pressure (IOP) established at the discretion of the Principal Investigator.
+* Glaucoma assessments, including optic nerve head optical coherence tomography (OCT) and standard white-on-white 24-2 visual field testing, performed within one year prior to study enrollment.
+* Ability to voluntarily provide written informed consent.
+* Ability and willingness to comply with scheduled visits, the treatment plan, and other study procedures.
+* Women of childbearing potential, with no history of bilateral tubal occlusion, hysterectomy, or bilateral oophorectomy, must agree to continue using a barrier or hormonal contraceptive method or an intrauterine device (IUD) throughout the study. The contraceptive method must have been initiated at least 30 days prior to signing the informed consent form (ICF).
+
+Exclusion Criteria:
+
+* Best-corrected visual acuity (BCVA) of LogMAR 1.0 or worse in one or both eyes.
+* Participants with only one functionally seeing eye.
+* Participants with suspected angle closure, primary angle closure, or chronic primary angle-closure glaucoma.
+* Ocular and/or systemic conditions that contraindicate the use of the active ingredients of the investigational products (e.g., bronchial asthma, chronic obstructive pulmonary disease, or second-degree atrioventricular block).
+* Corneal abnormalities that prevent Goldmann applanation tonometry.
+* Systemic or topical corticosteroid use within two months prior to study enrollment.
+* History of intraocular surgery within six months prior to study enrollment.
+* History of ocular laser surgery within three months prior to study enrollment.
+* Known allergy or hypersensitivity to any component of the study formulation or to any products used during study visits.
+* Pregnant or breastfeeding women, or women planning to become pregnant during the study period.
+* Any condition or disease that, in the opinion of the Principal Investigator, makes the participant unsuitable for study enrollment.
+* Participation in any clinical research study within 90 days prior to enrollment in the present study.
+* Previous participation in this same study.
+* Being an immediate family member (e.g., spouse, parent/legal guardian, sibling, or child) of, or being, an employee of the investigational site or sponsor, or an individual directly involved in the conduct of this study.</pre></details></section><section><h2>Critères évalués (tels que déclarés) <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li><strong>Principal :</strong> Change in Intraocular Pressure (IOP) <small>[Baseline and Day 30 of each treatment period.]</small></li><li>Secondaire : Participants Experiencing at Least One Related Adverse Event <small>[Through study completion, an average of 75 days.]</small></li><li>Secondaire : Change in Best-Corrected Visual Acuity (BCVA) <small>[Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]</small></li><li>Secondaire : Ocular Surface Integrity <small>[Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]</small></li><li>Secondaire : Heart Rate <small>[Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]</small></li><li>Secondaire : Systolic Blood Pressure <small>[Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]</small></li><li>Secondaire : Diastolic Blood Pressure <small>[Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]</small></li><li>Secondaire : Occurrence of Ocular Burning <small>[Through study completion, an average of 75 days.]</small></li><li>Secondaire : Total Glaucoma Symptom Scale Score <small>[Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]</small></li></ul></section><section><h2>Résultats disponibles <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><span class="manque">Aucun résultat n'est déposé au registre à ce jour. Statut actuel : Pas encore en recrutement.</span></p></section><section><h2>Données de tolérance <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><span class="manque">Non disponibles : aucun résultat déposé au registre</span></p></section><section><h2>Publications liées <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li><span class="manque">Aucune publication liée identifiée</span></li></ul></section><section><h2>Promoteur, financeur et affiliations <span class="badge source">Registre ClinicalTrials.gov</span></h2><div class="acteurs">
+      <div><h3>Promoteur</h3><p class="def">Organisme responsable de l'essai, déclaré au registre.</p>
+        <p><strong>Laboratorios Sophia S.A de C.V.</strong> (industriel)</p>
+        <p>Collaborateurs déclarés : aucun déclaré</p></div>
+      <div><h3>Financeur</h3><p class="def">Organisme qui finance la recherche.</p>
+        <p><span class="manque">Non déclaré séparément dans le registre.</span> Le promoteur n'est pas présenté ici comme financeur : le registre ne le précise pas.</p></div>
+      <div><h3>Affiliations</h3><p class="def">Établissement des responsables de l'étude.</p>
+        <p><span class="manque">Aucun responsable déclaré au registre</span></p></div>
+    </div></section>
+<section><h2>Ce qui manque <span class="badge regle">calculé par l'outil</span></h2><ul><li>résultats (aucun résultat déposé au registre)</li><li>données de tolérance</li><li>publication liée</li><li>responsables de l'étude et leur affiliation</li></ul></section>
+<section><h2>Limites, intérêt pour la veille marketing, à retenir <span class="badge attente">non produit par l'outil</span></h2><p><span class="manque">Non rédigé automatiquement : les données extraites ne suffisent pas à produire une analyse fiable sans interprétation. Utilisez le bouton « Copier pour Claude / ChatGPT » pour obtenir une proposition, à vérifier.</span></p></section>
+<section><details><summary>Voir le texte copié par le bouton</summary>
+<textarea id="a-copier" readonly>Tu es assistant de veille scientifique sur le glaucome. À partir UNIQUEMENT des informations ci-dessous, rédige en français une fiche de synthèse avec ces rubriques :
+1. Question étudiée
+2. Traitement ou technologie
+3. Type d&#x27;étude
+4. Population et nombre de participants
+5. Comparateur
+6. Critères évalués
+7. Principaux résultats chiffrés (recopie les valeurs exactes et indique leur source)
+8. Données de tolérance
+9. Limites
+10. Intérêt potentiel pour une veille marketing — présenté comme une INTERPRÉTATION, séparé des faits
+11. À retenir (une phrase)
+
+Règles :
+- N&#x27;invente rien. Si une information manque, écris « non rapporté ».
+- Distingue un essai simplement enregistré, un protocole, des résultats déposés dans un registre et une publication de résultats.
+- Si la source est seulement le résumé d&#x27;un article, indique que la synthèse repose uniquement sur ce résumé.
+- Les rôles « suggérés » (traitement étudié / comparateur) sont à vérifier dans le texte source.
+- Ne confonds pas promoteur d&#x27;essai, financeur et affiliation des auteurs.
+- Termine par la liste des points à vérifier.
+
+=== INFORMATIONS ===
+SOURCE : registre ClinicalTrials.gov, essai NCT07972029 — https://clinicaltrials.gov/study/NCT07972029
+NIVEAU DE PREUVE : essai enregistré, AUCUN résultat déposé au registre
+Titre : PRO-252 Versus Krytantek Ofteno® PF in Participants With Primary Open-Angle Glaucoma and/or Ocular Hypertension
+Titre officiel : A Phase III, Randomized, Single-Masked, Crossover, Non-Inferiority Clinical Study to Evaluate the Efficacy, Safety, and Tolerability of PRO-252 Ophthalmic Solution Versus Krytantek Ofteno® PF in Participants With Primary Open-Angle Glaucoma and/or Ocular Hypertension
+Phase déclarée : Phase 3 · Statut : Pas encore en recrutement · Type : Interventionnelle
+Promoteur (déclaré) : Laboratorios Sophia S.A de C.V. (INDUSTRY) · Collaborateurs : aucun
+Financeur : non déclaré séparément dans le registre
+Participants : 42 (prévu) · Conditions : Glaucoma Open-Angle, Glaucoma, Ocular Hypertension
+Plan : {&#x27;but_principal&#x27;: &#x27;TREATMENT&#x27;, &#x27;insu&#x27;: &#x27;SINGLE&#x27;, &#x27;insu_description&#x27;: None, &#x27;insu_pour&#x27;: [&#x27;INVESTIGATOR&#x27;], &#x27;modele&#x27;: &#x27;CROSSOVER&#x27;, &#x27;modele_observationnel&#x27;: None, &#x27;repartition&#x27;: &#x27;RANDOMIZED&#x27;}
+Bras (rôle déclaré) :
+  - PRO-252 - Krytantek Ofteno® PF [EXPERIMENTAL] : Drug: PRO-252, Drug: Krytantek Ofteno® PF
+  - Krytantek Ofteno® PF - PRO-252 [EXPERIMENTAL] : Drug: PRO-252, Drug: Krytantek Ofteno® PF
+Critères principaux : Change in Intraocular Pressure (IOP) [Baseline and Day 30 of each treatment period.]
+Critères secondaires : Participants Experiencing at Least One Related Adverse Event [Through study completion, an average of 75 days.]; Change in Best-Corrected Visual Acuity (BCVA) [Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]; Ocular Surface Integrity [Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]; Heart Rate [Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]; Systolic Blood Pressure [Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]; Diastolic Blood Pressure [Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]; Occurrence of Ocular Burning [Through study completion, an average of 75 days.]; Total Glaucoma Symptom Scale Score [Baseline (Day 0), crossover (Day 30±2 days), and final visit (Day 60±2 days).]
+
+DESCRIPTION (registre, texte source) :
+Phase III, randomized, single-blind, crossover, non-inferiority clinical trial designed to evaluate the efficacy, safety, and tolerability of PRO-252 ophthalmic solution versus Krytantek Ofteno® PF in participants with primary open-angle glaucoma and/or ocular hypertension.
+
+The study will enroll 42 participants diagnosed with primary open-angle glaucoma and/or ocular hypertension. Participants will be randomized in a 1:1 ratio to one of two treatment sequences (AB or BA), receiving both treatments and serving as their own controls.
+
+Treatment will consist of instilling one drop onto the ocular surface of the study eye over a 30-day period for each assigned treatment sequence (AB or BA). Participants will self-administer the study products at home according to the instructions provided by the principal investigator or designated study personnel.
+
+The study will be conducted at ophthalmology centers in Mexico and will include male and female participants aged 18 years or older who meet the established inclusion and exclusion criteria.
+
+RÉSULTATS : aucun résultat déposé au registre.</textarea></details></section>
+<p><small>Fiche générée le 2026-12-04 06:19 par Glaucoma Intelligence. Extraits des sources en langue originale.</small></p>
+</main><script>
+function copierFiche(){
+  var zone=document.getElementById('a-copier'), bouton=document.getElementById('bouton-copier');
+  function fait(){bouton.textContent='Copié ✓ — collez dans Claude ou ChatGPT';setTimeout(function(){bouton.textContent='Copier pour Claude / ChatGPT'},3000);}
+  function secours(){zone.parentElement.open=true;zone.select();try{document.execCommand('copy');fait();}
+    catch(err){bouton.textContent='Sélectionnez le texte ci-dessous puis Ctrl+C';}}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(zone.value).then(fait,secours);}else{secours();}
+}
+
+function demanderBU(b){
+  var ref=(b.parentElement.querySelector('.ref-peb')||b.parentElement.parentElement.querySelector('.ref-peb')).value, url=b.getAttribute('data-url'), libelle=b.textContent;
+  function fini(ok){b.textContent=ok?'Référence copiée ✓':'Copiez la référence ci-dessous';
+    if(!ok){var t=b.parentElement.querySelector('.ref-peb');t.hidden=false;t.select();}
+    if(url){window.open(url,'_blank','noopener');}else{b.textContent+=' — ouvrez l’onglet « Demande PEB » du catalogue de la BU';}
+    setTimeout(function(){b.textContent=libelle},6000);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(ref).then(function(){fini(true)},function(){fini(false)});}
+  else{fini(false);}
+}
+</script></body></html>
