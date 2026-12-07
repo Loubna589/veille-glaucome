@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NCT07977970 — fiche essai</title><style>
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+:root{--fond:#f4f7fb;--carte:#fff;--texte:#0f1d33;--doux:#52627a;--bord:#e2e8f0;--accent:#0b4f8a;
+--ok:#146c43;--ok-fond:#e3f4ea;--att:#8a5300;--att-fond:#fdf1d8;--ver:#b42318;--ver-fond:#fdeceb;
+--reg:#3f3c9e;--reg-fond:#ecebfb;--src-fond:#f1f5f9;--mark:#fff1a8;--manque:#b42318;--turquoise:#14b8a6;}
+@media screen{:root{--fond:#03060c;--carte:#0a1220;--texte:#e8f1fb;--doux:#93a7c2;
+--bord:#17263d;--accent:#4cc9f0;--ok:#6fd6a0;--ok-fond:#12301f;--att:#f3c15e;--att-fond:#352a10;--ver:#ff9a8f;
+--ver-fond:#3a1714;--reg:#b4b2ff;--reg-fond:#24234a;--src-fond:#0d1626;--mark:#5a4d10;--manque:#ff9a8f;--turquoise:#2dd4bf;}}
+*{box-sizing:border-box}body{margin:0;background:var(--fond);color:var(--texte);
+font:15.5px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media screen{body{background-image:radial-gradient(900px 500px at 85% -10%,rgba(76,201,240,.13),transparent 60%),
+linear-gradient(rgba(76,201,240,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(76,201,240,.045) 1px,transparent 1px);
+background-size:auto,32px 32px,32px 32px;background-attachment:fixed;color-scheme:dark}}
+:focus-visible{outline:3px solid var(--turquoise);outline-offset:2px;border-radius:6px}
+main{max-width:1000px;margin:0 auto;padding:20px 18px 64px}
+.bandeau{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;padding:6px 0 14px;color:var(--texte);text-decoration:none}
+.bandeau i{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#0b4f8a,#14b8a6);display:inline-block}
+header,section{background:var(--carte);border:1px solid var(--bord);border-radius:16px;padding:20px 24px;margin:0 0 16px;
+box-shadow:0 1px 2px rgba(15,29,51,.04),0 6px 20px -8px rgba(15,29,51,.12)}
+h1{font-size:1.45rem;line-height:1.3;margin:.2em 0 .5em}h2{font-size:1.1rem;margin:0 0 .6em;color:var(--accent)}
+h3{font-size:1rem;margin:1.1em 0 .4em}.surtitre{color:var(--doux);margin:0;font-size:.9rem}
+a{color:var(--accent)}small,.def{color:var(--doux)}.def{font-size:.88rem;margin:.2em 0 .6em}
+.grille{display:grid;grid-template-columns:max-content 1fr;gap:4px 16px;margin:12px 0 0}
+.grille dt{color:var(--doux)}.grille dd{margin:0}
+.badge{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;margin:2px 4px 2px 0;
+vertical-align:middle;background:var(--src-fond);color:var(--doux)}
+.badge.confirme{background:var(--ok-fond);color:var(--ok)}.lire-essai{margin:.7rem 0}.lire-essai small{color:var(--doux)}.bouton-lire{display:inline-block;font-weight:650;text-decoration:none;background:var(--accent);color:#fff;padding:7px 14px;border-radius:999px;margin:2px 6px 2px 0}.bouton-lire.secondaire{background:var(--src-fond);color:var(--accent);border:1px solid var(--bord);padding:4px 11px}@media screen{.bouton-lire:not(.secondaire){color:#03060c}}.signalement{margin:.6rem 0;padding:.6rem .8rem;border-radius:8px;font-size:.95rem}.signalement.retracte{background:#c0392b;color:#fff}.signalement.retracte a{color:#fff}.signalement.erratum{background:#fdebd0;color:#7e4a0b;border:1px solid #e59a3a}.badge.attente{background:var(--att-fond);color:var(--att)}
+.badge.verifier{background:var(--ver-fond);color:var(--ver)}.badge.regle{background:var(--reg-fond);color:var(--reg)}
+.rubrique{font-weight:600}.manque{color:var(--manque);font-style:italic}
+mark{background:var(--mark);color:inherit;padding:0 2px;border-radius:3px}
+blockquote{margin:.5em 0;padding:.5em .9em;border-left:3px solid var(--bord);background:var(--src-fond);border-radius:0 6px 6px 0}
+pre{white-space:pre-wrap;font-size:.85rem;background:var(--src-fond);padding:10px;border-radius:6px}
+.defile{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.4em 0}
+th,td{border:1px solid var(--bord);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--src-fond)}
+.analyse{background:var(--src-fond);padding:6px 10px;border-radius:6px;font-size:.92rem}
+.acteurs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.acteurs>div{border:1px solid var(--bord);border-radius:8px;padding:10px 12px}.acteurs h3{margin-top:0}
+.copier{position:sticky;top:0;z-index:2;display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+background:var(--fond);padding:10px 0;margin-bottom:8px}
+button{font:inherit;font-weight:600;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer}
+@media screen{button{color:#10141a}}
+textarea{width:100%;min-height:260px;font:13px/1.4 ui-monospace,Consolas,monospace;background:var(--src-fond);
+color:var(--texte);border:1px solid var(--bord);border-radius:6px;padding:8px}
+details{margin:.5em 0}summary{cursor:pointer;color:var(--accent)}
+.retour{font-size:.92rem;margin:0 0 4px}
+
+.acces p{margin:.5em 0}.bouton-acces{display:inline-block;font-weight:600;background:var(--accent);color:#fff;border:0;
+border-radius:8px;padding:8px 14px;text-decoration:none;cursor:pointer;font:inherit;font-weight:600}
+.bouton-acces.secondaire{background:var(--carte);color:var(--accent);border:1.5px solid var(--accent)}
+.ref-peb{min-height:140px;margin-top:8px}
+.statut-acces{padding:8px 12px;border-radius:8px;border-left:4px solid var(--doux)}
+.statut-acces--libre{border-left-color:#2e9d5b;background:rgba(46,157,91,.10)}
+.statut-acces--payant{border-left-color:#c2553f;background:rgba(194,85,63,.10)}
+.lien-secours{background:none;border:0;padding:0;color:var(--accent);text-decoration:underline;font-weight:400;font-size:.88rem;cursor:pointer}
+@media (prefers-color-scheme:dark){.bouton-acces{color:#10141a}.bouton-acces.secondaire{color:var(--accent)}}
+
+.qualite-etude h2 small{font-weight:400;font-size:.8rem;color:var(--doux);margin-left:6px}
+.qe-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}
+.qe-force{display:inline-block;font-weight:800;border-radius:999px;padding:4px 14px;margin:0 0 8px;color:#fff;background:#64748b}
+.qe-n1,.qe-n2{background:#146c43}.qe-n3{background:#a16207}.qe-n4{background:#c2410c}.qe-n5{background:#b42318}.qe-n0{background:#4f46e5}
+.pyramide{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:4px;justify-items:center}
+.pyramide li{background:var(--carte-2);border:1px solid var(--bord);border-radius:6px;padding:4px 8px;font-size:.8rem;color:var(--doux);text-align:center}
+.pyramide li b{color:var(--texte);margin-right:4px}
+.pyramide .pyr-1{width:52%}.pyramide .pyr-2{width:64%}.pyramide .pyr-3{width:76%}.pyramide .pyr-4{width:88%}.pyramide .pyr-5{width:100%}
+.pyramide li.actif{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}.pyramide li.actif b{color:#fff}
+.qe-criteres{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.qe-criteres li{display:grid;grid-template-columns:22px 1fr;column-gap:6px;font-size:.9rem}
+.qe-criteres li small{grid-column:2;color:var(--doux)}
+.qe-criteres li span{font-weight:800;text-align:center}
+.qe-criteres li.oui span{color:#146c43}.qe-criteres li.non{opacity:.75}
+.qe-alerte{background:var(--att-fond);border-radius:8px;padding:6px 10px;margin:8px 0 0;font-size:.88rem}
+@media (prefers-color-scheme:dark){.pyramide li.actif{color:#0a1120}.pyramide li.actif b{color:#0a1120}.qe-criteres li.oui span{color:#6fd6a0}}
+
+@media (max-width:600px){.grille{grid-template-columns:1fr}.grille dt{margin-top:6px}header,section{padding:14px}}
+</style></head>
+<body><main>
+<a class="bandeau" href="../index.html"><i aria-hidden="true"></i>Glaucoma Intelligence</a><nav class="retour"><a href="../index.html">Accueil</a> · <a href="../etudes.html">← Essais &amp; articles</a> · <a href="../recherche.html">Rechercher</a> · <a href="../carte.html">Carte des acteurs</a> · <a href="../alertes.html">Alertes</a></nav>
+<div class="copier"><button id="bouton-copier" type="button" onclick="copierFiche()">Copier pour Claude / ChatGPT</button>
+<small>Copie une consigne + les faits de cette fiche, à coller dans votre assistant.</small></div>
+
+    <header>
+      <p class="surtitre">Fiche essai clinique · NCT07977970 · <a href="https://clinicaltrials.gov/study/NCT07977970" target="_blank" rel="noopener">voir sur ClinicalTrials.gov</a></p>
+      <h1>Phacogoniotomy for Normal-Tension Glaucoma and Cataract</h1>
+      <p><span class="badge attente">ESSAI ENREGISTRÉ — AUCUN RÉSULTAT DÉPOSÉ AU REGISTRE</span></p>
+      <p class="lire-essai"><a class="bouton-lire" href="https://clinicaltrials.gov/study/NCT07977970" target="_blank" rel="noopener">📄 Voir l’essai sur ClinicalTrials.gov (gratuit)</a> <small>Pas encore de résultats déposés : le registre montre le protocole et l’avancement.</small></p>
+      <dl class="grille">
+        <dt>Phase (déclarée)</dt><dd>Non renseignée</dd>
+        <dt>Statut</dt><dd>Pas encore en recrutement</dd>
+        <dt>Type d'étude</dt><dd>Observationnelle</dd>
+        <dt>Participants</dt><dd>56 (prévu)</dd>
+        <dt>Première publication au registre</dt><dd>2026-12-07</dd>
+        <dt>Dernière mise à jour au registre</dt><dd>2026-12-07</dd>
+        <dt>Début · fin principale</dt><dd>2026-12-31 · 2027-08-31</dd>
+        <dt>Détecté par l'outil le</dt><dd>2026-12-07 · 0 modification(s) repérée(s) depuis</dd>
+      </dl>
+      <p class="rubriques"><strong>Rubrique :</strong> <span class="rubrique">Dispositifs et chirurgie</span> <small>intervention de type PROCEDURE déclaré au registre : Phacoemulsification with intraocular lens implantation combined with 120° goniotomy</small> <span class="badge regle">classement automatique — règles dans config/rubriques.ini</span></p>
+    </header>
+<section><h2>Résumé et classification (IA) <span class="badge verifier">Généré par IA, non vérifié</span></h2><ul><li>Évaluer l'effet de réduction des médicaments, le contrôle de la PIO et la sécurité de la phacémulsification combinée à une goniotomie ab interno de 120°.</li><li>Étude observationnelle multicentrique rétrospective et prospective prévoyant d'inclure 212 cas de glaucome à pression normale et cataracte dans 23 centres en Chine.</li><li>Résultat non précisé dans le résumé</li></ul><p><strong>Catégorie : Chirurgie / laser</strong> — l'étude évalue la phacémulsification combinée à une goniotomie ab interno de 120° (GT)</p><p><small>Modèle gemini-flash-lite-latest · prompt resume_classification_v1 · le 2026-12-07 · statut : non_verifie · à partir du titre et du résumé de la source uniquement.</small></p></section><section><h2>Question étudiée <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><strong>Titre officiel :</strong> A Multicenter, Observational Cohort Study on the Efficacy and Safety of Phacoemulsification Combined With Goniotomy in Patients With Normal-Tension Glaucoma and Cataract</p><blockquote lang="en">This is a multicenter observational study designed to evaluate the medication-reducing effect, intraocular pressure (IOP) control, and safety of phacoemulsification with intraocular lens implantation combined with 120° ab interno goniotomy (GT) in patients with normal-tension glaucoma (NTG) and coexisting cataract. The study incorporates both retrospective and prospective cohorts.
+
+NTG is an important subtype of primary open-angle glaucoma characterized by glaucomatous optic nerve damage and corresponding visual field loss despite IOP remaining within the statistically normal range. Patients may require long-term treatment with multiple IOP-lowering medications, which can impose substantial treatment burdens. Goniotomy, a form of minimally invasive glaucoma surgery (MIGS), can be combined with cataract surgery to potentially reduce medication dependence while maintaining IOP control. However, prospective evidence supporting this approach in patients with NTG remains limited, particularly in the Chinese population.
+
+The study plans to include 212 cases across 23 participating ophthalmic centers in China, led by Zhongshan Ophthalmic Center, Sun Yat-sen University. Eligible patients are aged 36 years or older, have NTG with coexisting visually significant cataract, and have preoperative IOP ≤21 mmHg while using two to four topical antiglaucoma medications. The study does not assign treatment; it observes outcomes following surgery performed as part of routine clinical care.
+
+The primary outcome measure is the reduction in the number of antiglaucoma medications at 12 months after surgery compared with baseline, with medications counted by active ingredient.
+
+Secondary outcome measures include IOP and surgical success rates at 12 months after surgery. Complete success is defined as IOP ≤15 mmHg without IOP-lowering medication, without vision-threatening complications or further glaucoma surgery. Qualified success uses the same criteria but permits IOP-lowering medication. IOP is measured primarily by Goldmann applanation tonometry, with non-contact tonometry used when Goldmann measurement is not feasible. Additional data collected include intraoperative and postoperative complications, visual acuity, visual field parameters, ocular biometric parameters, and further glaucoma surgery.
+
+The study aims to provide multicenter clinical evidence on whether combined cataract surgery and 120° goniotomy can reduce medication burden while maintaining IOP control in patients with NTG and coexisting cataract, thereby informing clinical decision-making for this population.</blockquote></section><section><h2>Traitement ou technologie, et comparateur <span class="badge source">Registre ClinicalTrials.gov</span><span class="badge confirme">rôles CONFIRMÉS : type de bras déclaré au registre</span></h2><div class="defile"><table><thead><tr><th>Bras</th><th>Rôle déclaré</th><th>Interventions</th><th>Description (registre)</th></tr></thead><tbody><tr><td><strong>Retrospective cases</strong></td><td>non rapporté</td><td>Procedure: Phacoemulsification with intraocular lens implantation combined with 120° goniotomy</td><td><small lang="en">Source and selection of study participants: Outpatients seen between January 2021 and June 2026 in the glaucoma departments of participating ophthalmic centers or the ophthalmology departments of participating hospitals will be screened. Eligible cases will be selected from the medical record systems of these centers or hospitals. Patients who have not completed one year of follow-up will continue to be followed.</small></td></tr><tr><td><strong>Prospective cases</strong></td><td>non rapporté</td><td>Procedure: Phacoemulsification with intraocular lens implantation combined with 120° goniotomy</td><td><small lang="en">Source and selection of study participants: Participants will be recruited from the outpatient clinics of the glaucoma departments of participating ophthalmic centers or the ophthalmology departments of participating hospitals. In accordance with routine clinical practice and clinical research requirements in China, potential participants will schedule outpatient appointments online, by telephone, or through on-site registration. The principal investigator at each center is a specialist who provides outpatient consultations. All patients will be assessed. Those who are considered potentially eligible will be approached by a CRC or an assistant and will enter the screening process after providing written informed consent.</small></td></tr></tbody></table></div></section><section><h2>Type d'étude <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li>Type : Observationnelle · phase déclarée : Non renseignée</li></ul></section><section><h2>Population et participants <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li>Conditions déclarées : Low Tension Glaucoma, Phacogoniotomy</li><li>Âge : 36 Years → max. non rapporté</li><li>Sexe : tous</li><li>Volontaires sains acceptés : non</li><li>Nombre de participants : <mark>56 (prévu)</mark></li></ul><details><summary>Critères d'inclusion et d'exclusion (texte du registre)</summary><pre lang="en">Inclusion Criteria:
+
+1. Age ≥36 years, with no restriction on sex.
+2. All of the following criteria must be met:
+
+   1. Previous untreated intraocular pressure (IOP) ≤21 mmHg, with no obvious subjective symptoms, such as ocular pain or decreased vision, before visual field progression.
+   2. Characteristic glaucomatous optic nerve damage, such as neuroretinal rim thinning, focal notching, RNFL defects, or progressive enlargement of the cup-to-disc ratio. (Note: Patients with high myopia whose visual fields do not show typical glaucomatous changes are not eligible. Axial length \&gt;28 mm and pathological myopia are already listed as exclusion criteria. Patients with non-pathological high myopia may therefore be included if their axial length is ≤28 mm, their IOP has always been ≤21 mmHg, and their visual fields show typical glaucomatous changes.)
+   3. Glaucomatous visual field defects consistent with the optic nerve damage.
+   4. An open anterior chamber angle on gonioscopy.
+   5. Exclusion of other ocular conditions, including conditions associated with visual field defects, such as congenital or hereditary optic neuropathies; conditions associated with optic disc abnormalities, such as physiological large cupping, optic disc coloboma, buried optic disc drusen, lamina cribrosa defects, and ischemic or compressive optic neuropathies; conditions that may give a misleading impression of low IOP, such as steroid-induced glaucoma with normalization of IOP after steroid withdrawal, or IOP reduction following systemic administration of IOP-lowering medications; and conditions that may affect ocular parameter collection, such as diabetic retinopathy, age-related macular degeneration, ocular trauma, and strabismus.
+   6. Exclusion of visual pathway disease by contrast-enhanced MRI of the brain and orbits. (This examination is required for every enrolled patient, and the results are valid for one year.)
+3. Preoperative IOP ≤21 mmHg while using 2-4 topical glaucoma medications. (Note: IOP must never have exceeded 21 mmHg in previous single measurements, repeated measurements, or 24-hour IOP monitoring, and must remain ≤21 mmHg with current medication use.)
+4. Clinically significant cataract before surgery and uncorrected visual acuity ≤0.63 measured using an ETDRS chart.
+5. Retrospective cohort: Patients who meet the above criteria, have undergone phacogoniotomy surgery, and have complete medical records, regardless of whether they have completed the full follow-up schedule. Prospective cohort: Patients who meet the above criteria and agree to undergo "小青白" surgery. (Note: The incision must be performed using a non-device-dependent approach, with instruments such as a Tanito hook, a Lanxin knife, a Zeng's knife, or a bent 25-26G needle. Procedures using KDB as the cutting instrument are not eligible.)
+6. Voluntary participation in the study, provision of written informed consent, and agreement to attend follow-up visits according to the study schedule.
+
+Exclusion Criteria:
+
+1. Any history of intraocular surgery or ocular trauma.
+2. Other types of glaucoma, including primary angle-closure glaucoma, juvenile open-angle glaucoma (onset before 36 years of age, even if the patient currently meets the age criterion for inclusion), and any type of secondary glaucoma, including secondary angle-closure, pigmentary, steroid-induced, angle-recession, neovascular, inflammatory, and pseudoexfoliative glaucoma.
+3. Any severe ocular disease that affects ocular parameter collection or interferes with visual field testing.
+4. Pregnancy, breastfeeding, or plans to become pregnant in the near future.
+5. Severe anxiety or depression, or any psychiatric disorder.
+6. Axial length \&gt;28 mm or pathological myopia.</pre></details></section><section><h2>Critères évalués (tels que déclarés) <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li><strong>Principal :</strong> Reduction in glaucoma medication use <small>[Screening period, Postoperatively Day1, Day 7, Month 1, Month 3, Month 6, Month 9, Month 12]</small></li><li>Secondaire : Surgery complications <small>[Postoperatively Day1, Day 7, Month 1, Month 3, Month 6, Month 9, Month 12]</small></li><li>Secondaire : Intraocular pressure at 12 months after surgery <small>[Screening period, Postoperatively Day1, Day 7, Month 1, Month 3, Month 6, Month 9, Month 12]</small></li></ul></section><section><h2>Résultats disponibles <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><span class="manque">Aucun résultat n'est déposé au registre à ce jour. Statut actuel : Pas encore en recrutement.</span></p></section><section><h2>Données de tolérance <span class="badge source">Registre ClinicalTrials.gov</span></h2><p><span class="manque">Non disponibles : aucun résultat déposé au registre</span></p></section><section><h2>Publications liées <span class="badge source">Registre ClinicalTrials.gov</span></h2><ul><li><span class="badge regle">contexte</span> sans PMID — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Zhang XL, Song YH, Fan SJ, Tang L, Lu L, Xie L, Tang GX, Yuan HP, Zhou MW. Expert recommendations of phacoemulsification cataract extraction and intraocular lens implantation combined with goniosynechialysis and goniotomy for advanced PACG with cataract. Chinese Journal of Experimental Ophthalmology. 2023 Feb 10;41(2):97-100. doi: 10.3760/cma.j.cn115989-20221127-00550.</small></li><li><span class="badge regle">contexte</span> sans PMID — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Zhang XL, Pan XJ, Ke M, Tang L, Xie L, Tao LM, Fan SJ, Tang GX, Duan XC, Yuan HP; Glaucoma Society of Ophthalmology, Guangdong Medical Association. Expert recommendation on the management of perioperative hyphema and intraocular pressure spike following goniotomy. Chinese Journal of Experimental Ophthalmology. 2024 Oct 10;42(10):881-886. doi: 10.3760/cma.j.cn115989-20240602-00141.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40921655/" target="_blank" rel="noopener">PMID 40921655</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Glaucoma Group of Ophthalmology Branch of Chinese Medical Association; Glaucoma Group of Chinese Ophthalmologist Association. [Chinese expert consensus on the diagnosis and treatment of normal tension glaucoma (2025)]. Zhonghua Yan Ke Za Zhi. 2025 Sep 11;61(9):661-666. doi: 10.3760/cma.j.cn112142-20250607-00269. Chinese.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/28424171/" target="_blank" rel="noopener">PMID 28424171</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">European Glaucoma Society Terminology and Guidelines for Glaucoma, 4th Edition - Chapter 2: Classification and terminologySupported by the EGS Foundation: Part 1: Foreword; Introduction; Glossary; Chapter 2 Classification and Terminology. Br J Ophthalmol. 2017 May;101(5):73-127. doi: 10.1136/bjophthalmol-2016-EGSguideline.002. Epub 2017 Apr 18. No abstract available.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/33903701/" target="_blank" rel="noopener">PMID 33903701</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Chang EK, Gupta S, Chachanidze M, Hall N, Chang TC, Sola-Del Valle D. Safety and efficacy of microinvasive glaucoma surgery with cataract extraction in patients with normal-tension glaucoma. Sci Rep. 2021 Apr 26;11(1):8910. doi: 10.1038/s41598-021-88358-6.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/36862355/" target="_blank" rel="noopener">PMID 36862355</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Kuerten D, Walter P, Baumgarten S, Fuest M, Plange N. 12-month outcomes of ab interno excisional goniotomy combined with cataract surgery in primary open-angle glaucoma and normal tension glaucoma. Int Ophthalmol. 2023 Aug;43(8):2605-2612. doi: 10.1007/s10792-023-02659-5. Epub 2023 Mar 2.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/35357642/" target="_blank" rel="noopener">PMID 35357642</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Baumgarten S, Plange N, Htoon HM, Lohmann T, Videa A, Koutsonas A, Schellhase H, Kuerten D, Walter P, Fuest M. Outcomes of combined single-use dual blade goniotomy and cataract surgery. Int Ophthalmol. 2022 Sep;42(9):2685-2696. doi: 10.1007/s10792-022-02257-x. Epub 2022 Mar 31.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40408227/" target="_blank" rel="noopener">PMID 40408227</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Song Y, Ye X, Yang M, Zhang Z, Zeng L, Fan H, Xie L, Zhu X, Zhang H, Feng Y, Xu J, Ke M, Bao Q, Pan X, Ge Q, Lin F, Yang Z, Fang Z, Wang Z, Xiaokaiti D, Fan S, Fan N, Qi Y, Zhang X; ECO study group. Outcomes of Phacogoniotomy for Medically Controlled and Uncontrolled Primary Open Angle Glaucoma With Cataract: A Multicenter Study. J Glaucoma. 2025 Aug 1;34(8):591-597. doi: 10.1097/IJG.0000000000002598. Epub 2025 May 24.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/36417677/" target="_blank" rel="noopener">PMID 36417677</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Song Y, Zhang Y, Li F, Zhang Y, Lin F, Lv A, Li X, Lu P, Xiao M, Zhang H, Yan X, Zhu X, Song W, Zhao X, Gao X, Hu K, Liang X, Zhang X, Wang Z, Shi J, Zhu Y, Zhang Y, Fan S, Tang G, Lu L, Xie L, Yuan H, Zhou M, Chen W, Tang L, Lam DSC, Weinreb RN, Zhang X; PVP Study Group. One-Year Results of a Multicenter Study: Intraocular Pressure-Lowering Effect of Combined Phacoemulsification, Goniosynechialysis, and Goniotomy for Cases of Advanced Primary Angle-Closure Glaucoma With Cataract. Asia Pac J Ophthalmol (Phila). 2022 Nov 1;11(6):529-535. doi: 10.1097/APO.0000000000000579.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40244620/" target="_blank" rel="noopener">PMID 40244620</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Song Y, Fan S, Tang L, Lin F, Li F, Lv A, Li X, Wen T, Lu L, Xiao M, Xie L, Zhu X, Tang G, Zhang H, Yan X, Yuan H, Song W, Yang Y, Xu J, Zhou F, Wang Z, Jin L, Liang X, Zhou M, Zhao X, Chen W, Park KH, Barton K, Aung T, Tham CC, Lam DSC, Weinreb RN, Wang N, Zhang X; PVP Study Group. Two-Year Outcomes of Phacogoniotomy vs Phacotrabeculectomy for Advanced Primary Angle-Closure Glaucoma With Cataract: A Noninferiority Randomized Clinical Trial. JAMA Ophthalmol. 2025 Jun 1;143(6):462-469. doi: 10.1001/jamaophthalmol.2025.0685.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/40049755/" target="_blank" rel="noopener">PMID 40049755</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Song Y, Xie L, Zhu X, Fan S, Lv A, Tang G, Zhang H, Tang L, Zhang Y, Lu L, Xiao M, Yuan H, Song W, Zhou M, Zhao X, Wang Z, Lin F, Liang X, Peng Y, Chen Y, Wang Z, Jin L, Park KH, Barton K, Chen W, Wang N, Han Y, Lam D, Weinreb R, Aung T, Tham CC, Zhang X; PVP study group. Two-year outcome of phacogoniotomy for advanced primary angle-closure glaucoma with cataracts: a multicentre study. Br J Ophthalmol. 2025 Jun 23;109(7):770-774. doi: 10.1136/bjo-2024-325375.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/37054442/" target="_blank" rel="noopener">PMID 37054442</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Song Y, Zhu X, Zhang Y, Shu J, Dang G, Zhou W, Sun L, Li F, Lin F, Zhang Y, Liang X, Wang Z, Zhang Y, Zhang Y, Chen W, Zeng L, Tang L, Xie L, Lam DSC, Wang N, Barton K, Weinreb RN, Zhang X; PVP study group. Outcomes of Partial Versus Complete Goniotomy With or Without Phacoemulsification for Primary Open Angle Glaucoma: A Multicenter Study. J Glaucoma. 2023 Jul 1;32(7):563-568. doi: 10.1097/IJG.0000000000002210. Epub 2023 Mar 30.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/37573988/" target="_blank" rel="noopener">PMID 37573988</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Zhang Y, Yu P, Zhang Y, Sugihara K, Zhu X, Zhang Y, Yang X, Li X, Liu Y, Zhang H, Yan X, Zhang H, Lin F, Song Y, Gao X, Yuan H, Tang G, Zhou W, Fan S, Dang G, Tang L, Chen W, Wang N, Park KH, Barton K, Aung T, Lam DSC, Weinreb RN, Xie L, Tanito M, Zeng L, Zhang X; PVP Study Group. Influence of Goniotomy Size on Treatment Safety and Efficacy for Primary Open-Angle Glaucoma: A Multicenter Study. Am J Ophthalmol. 2023 Dec;256:118-125. doi: 10.1016/j.ajo.2023.08.002. Epub 2023 Aug 11.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/31767436/" target="_blank" rel="noopener">PMID 31767436</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Newman-Casey PA, Salman M, Lee PP, Gatwood JD. Cost-Utility Analysis of Glaucoma Medication Adherence. Ophthalmology. 2020 May;127(5):589-598. doi: 10.1016/j.ophtha.2019.09.041. Epub 2019 Oct 10.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/37311908/" target="_blank" rel="noopener">PMID 37311908</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Quaranta L, Novella A, Tettamanti M, Pasina L, Weinreb RN, Nobili A. Adherence and Persistence to Medical Therapy in Glaucoma: An Overview. Ophthalmol Ther. 2023 Oct;12(5):2227-2240. doi: 10.1007/s40123-023-00730-z. Epub 2023 Jun 14.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/37313943/" target="_blank" rel="noopener">PMID 37313943</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Tripathi RK, Shah A, Jalgaonkar SV, Kerkar S. Evaluation of antiglaucoma drug treatment awareness and patient-reported medication adherence: Determinants of glaucoma management. J Postgrad Med. 2023 Jul-Sep;69(3):146-152. doi: 10.4103/jpgm.jpgm_905_22.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/9780093/" target="_blank" rel="noopener">PMID 9780093</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Comparison of glaucomatous progression between untreated patients with normal-tension glaucoma and patients with therapeutically reduced intraocular pressures. Collaborative Normal-Tension Glaucoma Study Group. Am J Ophthalmol. 1998 Oct;126(4):487-97. doi: 10.1016/s0002-9394(98)00223-2.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/9780094/" target="_blank" rel="noopener">PMID 9780094</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">The effectiveness of intraocular pressure reduction in the treatment of normal-tension glaucoma. Collaborative Normal-Tension Glaucoma Study Group. Am J Ophthalmol. 1998 Oct;126(4):498-505. doi: 10.1016/s0002-9394(98)00272-4.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/21679915/" target="_blank" rel="noopener">PMID 21679915</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Wang D, Huang W, Li Y, Zheng Y, Foster PJ, Congdon N, He M. Intraocular pressure, central corneal thickness, and glaucoma in chinese adults: the liwan eye study. Am J Ophthalmol. 2011 Sep;152(3):454-462.e1. doi: 10.1016/j.ajo.2011.03.005. Epub 2011 Jun 16.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/21896871/" target="_blank" rel="noopener">PMID 21896871</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Liang YB, Friedman DS, Zhou Q, Yang X, Sun LP, Guo LX, Tao QS, Chang DS, Wang NL; Handan Eye Study Group. Prevalence of primary open angle glaucoma in a rural adult Chinese population: the Handan eye study. Invest Ophthalmol Vis Sci. 2011 Oct 21;52(11):8250-7. doi: 10.1167/iovs.11-7472.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/2779999/" target="_blank" rel="noopener">PMID 2779999</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Crichton A, Drance SM, Douglas GR, Schulzer M. Unequal intraocular pressure and its relation to asymmetric visual field defects in low-tension glaucoma. Ophthalmology. 1989 Sep;96(9):1312-4. doi: 10.1016/s0161-6420(89)32721-7.</small></li><li><span class="badge regle">contexte</span> <a href="https://pubmed.ncbi.nlm.nih.gov/3390051/" target="_blank" rel="noopener">PMID 3390051</a> — citée par le registre comme référence de contexte (pas une publication de l'essai)<br><small lang="en">Cartwright MJ, Anderson DR. Correlation of asymmetric damage with asymmetric intraocular pressure in normal-tension glaucoma (low-tension glaucoma). Arch Ophthalmol. 1988 Jul;106(7):898-900. doi: 10.1001/archopht.1988.01060140044020.</small></li></ul></section><section><h2>Promoteur, financeur et affiliations <span class="badge source">Registre ClinicalTrials.gov</span></h2><div class="acteurs">
+      <div><h3>Promoteur</h3><p class="def">Organisme responsable de l'essai, déclaré au registre.</p>
+        <p><strong>Sun Yat-sen University</strong> (académique ou autre)</p>
+        <p>Collaborateurs déclarés : aucun déclaré</p></div>
+      <div><h3>Financeur</h3><p class="def">Organisme qui finance la recherche.</p>
+        <p><span class="manque">Non déclaré séparément dans le registre.</span> Le promoteur n'est pas présenté ici comme financeur : le registre ne le précise pas.</p></div>
+      <div><h3>Affiliations</h3><p class="def">Établissement des responsables de l'étude.</p>
+        <p><span class="manque">Aucun responsable déclaré au registre</span></p></div>
+    </div></section>
+<section><h2>Ce qui manque <span class="badge regle">calculé par l'outil</span></h2><ul><li>résultats (aucun résultat déposé au registre)</li><li>données de tolérance</li><li>responsables de l'étude et leur affiliation</li></ul></section>
+<section><h2>Limites, intérêt pour la veille marketing, à retenir <span class="badge attente">non produit par l'outil</span></h2><p><span class="manque">Non rédigé automatiquement : les données extraites ne suffisent pas à produire une analyse fiable sans interprétation. Utilisez le bouton « Copier pour Claude / ChatGPT » pour obtenir une proposition, à vérifier.</span></p></section>
+<section><details><summary>Voir le texte copié par le bouton</summary>
+<textarea id="a-copier" readonly>Tu es assistant de veille scientifique sur le glaucome. À partir UNIQUEMENT des informations ci-dessous, rédige en français une fiche de synthèse avec ces rubriques :
+1. Question étudiée
+2. Traitement ou technologie
+3. Type d&#x27;étude
+4. Population et nombre de participants
+5. Comparateur
+6. Critères évalués
+7. Principaux résultats chiffrés (recopie les valeurs exactes et indique leur source)
+8. Données de tolérance
+9. Limites
+10. Intérêt potentiel pour une veille marketing — présenté comme une INTERPRÉTATION, séparé des faits
+11. À retenir (une phrase)
+
+Règles :
+- N&#x27;invente rien. Si une information manque, écris « non rapporté ».
+- Distingue un essai simplement enregistré, un protocole, des résultats déposés dans un registre et une publication de résultats.
+- Si la source est seulement le résumé d&#x27;un article, indique que la synthèse repose uniquement sur ce résumé.
+- Les rôles « suggérés » (traitement étudié / comparateur) sont à vérifier dans le texte source.
+- Ne confonds pas promoteur d&#x27;essai, financeur et affiliation des auteurs.
+- Termine par la liste des points à vérifier.
+
+=== INFORMATIONS ===
+SOURCE : registre ClinicalTrials.gov, essai NCT07977970 — https://clinicaltrials.gov/study/NCT07977970
+NIVEAU DE PREUVE : essai enregistré, AUCUN résultat déposé au registre
+Titre : Phacogoniotomy for Normal-Tension Glaucoma and Cataract
+Titre officiel : A Multicenter, Observational Cohort Study on the Efficacy and Safety of Phacoemulsification Combined With Goniotomy in Patients With Normal-Tension Glaucoma and Cataract
+Phase déclarée : Non renseignée · Statut : Pas encore en recrutement · Type : Observationnelle
+Promoteur (déclaré) : Sun Yat-sen University (OTHER) · Collaborateurs : aucun
+Financeur : non déclaré séparément dans le registre
+Participants : 56 (prévu) · Conditions : Low Tension Glaucoma, Phacogoniotomy
+Plan : {&#x27;but_principal&#x27;: None, &#x27;insu&#x27;: None, &#x27;insu_description&#x27;: None, &#x27;insu_pour&#x27;: None, &#x27;modele&#x27;: None, &#x27;modele_observationnel&#x27;: &#x27;COHORT&#x27;, &#x27;repartition&#x27;: None}
+Bras (rôle déclaré) :
+  - Retrospective cases [None] : Procedure: Phacoemulsification with intraocular lens implantation combined with 120° goniotomy
+  - Prospective cases [None] : Procedure: Phacoemulsification with intraocular lens implantation combined with 120° goniotomy
+Critères principaux : Reduction in glaucoma medication use [Screening period, Postoperatively Day1, Day 7, Month 1, Month 3, Month 6, Month 9, Month 12]
+Critères secondaires : Surgery complications [Postoperatively Day1, Day 7, Month 1, Month 3, Month 6, Month 9, Month 12]; Intraocular pressure at 12 months after surgery [Screening period, Postoperatively Day1, Day 7, Month 1, Month 3, Month 6, Month 9, Month 12]
+
+DESCRIPTION (registre, texte source) :
+This is a multicenter observational study designed to evaluate the medication-reducing effect, intraocular pressure (IOP) control, and safety of phacoemulsification with intraocular lens implantation combined with 120° ab interno goniotomy (GT) in patients with normal-tension glaucoma (NTG) and coexisting cataract. The study incorporates both retrospective and prospective cohorts.
+
+NTG is an important subtype of primary open-angle glaucoma characterized by glaucomatous optic nerve damage and corresponding visual field loss despite IOP remaining within the statistically normal range. Patients may require long-term treatment with multiple IOP-lowering medications, which can impose substantial treatment burdens. Goniotomy, a form of minimally invasive glaucoma surgery (MIGS), can be combined with cataract surgery to potentially reduce medication dependence while maintaining IOP control. However, prospective evidence supporting this approach in patients with NTG remains limited, particularly in the Chinese population.
+
+The study plans to include 212 cases across 23 participating ophthalmic centers in China, led by Zhongshan Ophthalmic Center, Sun Yat-sen University. Eligible patients are aged 36 years or older, have NTG with coexisting visually significant cataract, and have preoperative IOP ≤21 mmHg while using two to four topical antiglaucoma medications. The study does not assign treatment; it observes outcomes following surgery performed as part of routine clinical care.
+
+The primary outcome measure is the reduction in the number of antiglaucoma medications at 12 months after surgery compared with baseline, with medications counted by active ingredient.
+
+Secondary outcome measures include IOP and surgical success rates at 12 months after surgery. Complete success is defined as IOP ≤15 mmHg without IOP-lowering medication, without vision-threatening complications or further glaucoma surgery. Qualified success uses the same criteria but permits IOP-lowering medication. IOP is measured primarily by Goldmann applanation tonometry, with non-contact tonometry used when Goldmann measurement is not feasible. Additional data collected include intraoperative and postoperative complications, visual acuity, visual field parameters, ocular biometric parameters, and further glaucoma surgery.
+
+The study aims to provide multicenter clinical evidence on whether combined cataract surgery and 120° goniotomy can reduce medication burden while maintaining IOP control in patients with NTG and coexisting cataract, thereby informing clinical decision-making for this population.
+
+RÉSULTATS : aucun résultat déposé au registre.</textarea></details></section>
+<p><small>Fiche générée le 2026-12-07 17:31 par Glaucoma Intelligence. Extraits des sources en langue originale.</small></p>
+</main><script>
+function copierFiche(){
+  var zone=document.getElementById('a-copier'), bouton=document.getElementById('bouton-copier');
+  function fait(){bouton.textContent='Copié ✓ — collez dans Claude ou ChatGPT';setTimeout(function(){bouton.textContent='Copier pour Claude / ChatGPT'},3000);}
+  function secours(){zone.parentElement.open=true;zone.select();try{document.execCommand('copy');fait();}
+    catch(err){bouton.textContent='Sélectionnez le texte ci-dessous puis Ctrl+C';}}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(zone.value).then(fait,secours);}else{secours();}
+}
+
+function demanderBU(b){
+  var ref=(b.parentElement.querySelector('.ref-peb')||b.parentElement.parentElement.querySelector('.ref-peb')).value, url=b.getAttribute('data-url'), libelle=b.textContent;
+  function fini(ok){b.textContent=ok?'Référence copiée ✓':'Copiez la référence ci-dessous';
+    if(!ok){var t=b.parentElement.querySelector('.ref-peb');t.hidden=false;t.select();}
+    if(url){window.open(url,'_blank','noopener');}else{b.textContent+=' — ouvrez l’onglet « Demande PEB » du catalogue de la BU';}
+    setTimeout(function(){b.textContent=libelle},6000);}
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(ref).then(function(){fini(true)},function(){fini(false)});}
+  else{fini(false);}
+}
+</script></body></html>
