@@ -1,0 +1,382 @@
+{
+ "debut": "2026-12-04",
+ "fin": "2026-12-10",
+ "genere_le": "2026-12-10",
+ "chiffres": {
+  "articles": 57,
+  "nouveaux_essais": 2,
+  "changements_essais": 0
+ },
+ "mode": "ia",
+ "modele": "gemini-flash-lite-latest",
+ "version_prompt": "semaine_v3",
+ "points": [
+  {
+   "titre": "Effet du nétarsudil sur la cornée",
+   "texte": "Une étude a évalué l'épaisseur de la cornée (couche transparente à l'avant de l'œil) après un traitement par nétarsudil. Selon le résumé, une petite augmentation de l'épaisseur au centre a été observée à 3 mois.",
+   "pourquoi": "Pour un laboratoire, cela aide à mieux connaître les effets secondaires de ce traitement.",
+   "sources": [
+    "PMID:43149772"
+   ],
+   "etiquette": "Nouvel article",
+   "liens": [
+    {
+     "id": "PMID:43149772",
+     "lien": "https://pubmed.ncbi.nlm.nih.gov/43149772/",
+     "fiche": "fiches/43149772.html",
+     "titre": "Longitudinal changes in corneal layer thickness following netarsudil initiation in primary open-angle glaucoma: An anterior segment OCT study."
+    }
+   ]
+  },
+  {
+   "titre": "Chirurgie combinée pour le glaucome normal",
+   "texte": "Un nouvel essai teste une opération combinant la cataracte (opacité du cristallin) et une goniotomie (chirurgie pour abaisser la pression dans l'œil). L'étude prévoit d'inclure 212 patients en Chine.",
+   "pourquoi": "Pour les patients, cela pourrait offrir une nouvelle option chirurgicale combinée.",
+   "sources": [
+    "NCT07977970"
+   ],
+   "etiquette": "Nouvel essai",
+   "liens": [
+    {
+     "id": "NCT07977970",
+     "lien": "https://clinicaltrials.gov/study/NCT07977970",
+     "fiche": null,
+     "titre": "Phacogoniotomy for Normal-Tension Glaucoma and Cataract"
+    }
+   ]
+  },
+  {
+   "titre": "Ajout d'un anti-inflammatoire au latanoprost",
+   "texte": "Un nouvel essai a testé l'effet du pranoprofen (un anti-inflammatoire) chez des patients traités par le latanoprost (un collyre pour baisser la pression de l'œil). Soixante patients ont reçu les deux produits ou le latanoprost seul pendant 12 semaines.",
+   "pourquoi": "Pour un laboratoire, cela permet d'observer l'efficacité d'une double association de médicaments.",
+   "sources": [
+    "NCT07986004"
+   ],
+   "etiquette": "Nouvel essai",
+   "liens": [
+    {
+     "id": "NCT07986004",
+     "lien": "https://clinicaltrials.gov/study/NCT07986004",
+     "fiche": null,
+     "titre": "Pranoprofen Effect on Latanoprost-treated Primary Open-angle Glaucoma"
+    }
+   ]
+  },
+  {
+   "titre": "Changement de traitement pour l'œdème maculaire",
+   "texte": "Une revue systématique a évalué le changement de traitement vers le faricimab ou un implant de dexaméthasone (un médicament corticoïde). Les chercheurs ont observé des améliorations anatomiques, mais des gains visuels variables.",
+   "pourquoi": "Pour les patients, cela montre l'efficacité des stratégies de changement de traitement.",
+   "sources": [
+    "PMID:43158038"
+   ],
+   "etiquette": "Nouvel article",
+   "liens": [
+    {
+     "id": "PMID:43158038",
+     "lien": "https://pubmed.ncbi.nlm.nih.gov/43158038/",
+     "fiche": "fiches/43158038.html",
+     "titre": "Treatment Switching Strategies for Diabetic Macular Edema: A Systematic Review of Response Predictors and Outcomes After Faricimab or Dexamethasone Implants."
+    }
+   ]
+  },
+  {
+   "titre": "Analogues de la prostaglandine et cils",
+   "texte": "Une étude a analysé l'utilisation des analogues de la prostaglandine (une famille de médicaments pour les yeux) pour la pousse des cils. Le bimatoprost augmente la croissance des cils mais présente des effets indésirables autour de l'œil.",
+   "pourquoi": "Pour les patients, cela rappelle qu'il faut être prudent avec les usages cosmétiques de ces produits.",
+   "sources": [
+    "PMID:43134715"
+   ],
+   "etiquette": "Nouvel article",
+   "liens": [
+    {
+     "id": "PMID:43134715",
+     "lien": "https://pubmed.ncbi.nlm.nih.gov/43134715/",
+     "fiche": "fiches/43134715.html",
+     "titre": "Prostaglandin analogues for eyelash hypotrichosis: an integrated review of mechanisms, clinical trials and cosmetic-use controversies."
+    }
+   ]
+  }
+ ],
+ "erreur": null,
+ "selection": [
+  {
+   "id": "PMID:43149772",
+   "type": "article",
+   "titre": "Longitudinal changes in corneal layer thickness following netarsudil initiation in primary open-angle glaucoma: An anterior segment OCT study.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43149772/",
+   "fiche": "fiches/43149772.html",
+   "score": 4,
+   "raisons": [
+    "article de la semaine",
+    "produit suivi étudié : netarsudil"
+   ]
+  },
+  {
+   "id": "NCT07977970",
+   "type": "essai",
+   "titre": "Phacogoniotomy for Normal-Tension Glaucoma and Cataract",
+   "lien": "https://clinicaltrials.gov/study/NCT07977970",
+   "fiche": null,
+   "score": 3,
+   "raisons": [
+    "nouvel essai"
+   ]
+  },
+  {
+   "id": "NCT07986004",
+   "type": "essai",
+   "titre": "Pranoprofen Effect on Latanoprost-treated Primary Open-angle Glaucoma",
+   "lien": "https://clinicaltrials.gov/study/NCT07986004",
+   "fiche": null,
+   "score": 3,
+   "raisons": [
+    "nouvel essai"
+   ]
+  },
+  {
+   "id": "PMID:43140722",
+   "type": "article",
+   "titre": "Can AI help us in glaucoma research: a systematic review of diagnostic criteria of glaucoma in AI studies.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43140722/",
+   "fiche": "fiches/43140722.html",
+   "score": 3,
+   "raisons": [
+    "article de la semaine",
+    "méta-analyse ou revue systématique"
+   ]
+  },
+  {
+   "id": "PMID:43158038",
+   "type": "article",
+   "titre": "Treatment Switching Strategies for Diabetic Macular Edema: A Systematic Review of Response Predictors and Outcomes After Faricimab or Dexamethasone Implants.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43158038/",
+   "fiche": "fiches/43158038.html",
+   "score": 3,
+   "raisons": [
+    "article de la semaine",
+    "méta-analyse ou revue systématique"
+   ]
+  },
+  {
+   "id": "PMID:43134715",
+   "type": "article",
+   "titre": "Prostaglandin analogues for eyelash hypotrichosis: an integrated review of mechanisms, clinical trials and cosmetic-use controversies.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43134715/",
+   "fiche": "fiches/43134715.html",
+   "score": 2,
+   "raisons": [
+    "article de la semaine",
+    "produit suivi cité : bimatoprost, latanoprost, omidenepag"
+   ]
+  },
+  {
+   "id": "PMID:43133447",
+   "type": "article",
+   "titre": "Clinical validation of an ultra-low-cost smartphone-based offline AI platform for glaucoma screening in low-resource settings.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43133447/",
+   "fiche": "fiches/43133447.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43134387",
+   "type": "article",
+   "titre": "Glaucoma Drainage Device and Endothelial Cell Loss Compare (DECLARE): Study Protocol for a Randomized Controlled Glaucoma Surgical Trial.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43134387/",
+   "fiche": "fiches/43134387.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43134403",
+   "type": "article",
+   "titre": "An Integrated Single-cell Multi-Omics Atlas of the Human Optic Nerve.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43134403/",
+   "fiche": "fiches/43134403.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43135292",
+   "type": "article",
+   "titre": "Late-Onset Leber Hereditary Optic Neuropathy: A Case Series of 16 Patients Diagnosed Above 65 Years of Age.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43135292/",
+   "fiche": "fiches/43135292.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43135767",
+   "type": "article",
+   "titre": "Implantable and Device-Based Nanomedicine Platforms in Glaucoma and Optic Neuropathies: A Narrative Review Bridging Pharmacology and Biomedical Engineering.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43135767/",
+   "fiche": "fiches/43135767.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43136038",
+   "type": "article",
+   "titre": "Vamikibart for treatment of uveitic macular edema.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43136038/",
+   "fiche": "fiches/43136038.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43136821",
+   "type": "article",
+   "titre": "Abstract Supplement: Basic Science and Pathogenesis.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43136821/",
+   "fiche": "fiches/43136821.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43137003",
+   "type": "article",
+   "titre": "Abstract Supplement: Basic Science and Pathogenesis.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43137003/",
+   "fiche": "fiches/43137003.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43139089",
+   "type": "article",
+   "titre": "The ocular GIP/GIPR axis: a scoping review of experimental evidence and ocular outcomes associated with dual incretin agonism.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43139089/",
+   "fiche": "fiches/43139089.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43139954",
+   "type": "article",
+   "titre": "Glaucoma and the risk of incident dementia: a systematic review and meta-analysis.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43139954/",
+   "fiche": "fiches/43139954.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43140750",
+   "type": "article",
+   "titre": "Nationwide ophthalmology-based prevalence and clinical profile of pseudoexfoliation syndrome in Argentina: the PEXAR Study.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43140750/",
+   "fiche": "fiches/43140750.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43140945",
+   "type": "article",
+   "titre": "Retinal neuroprotection in glaucoma: from molecular vulnerability to novel and repurposed therapeutics, targeted delivery, and biomarker-guided trials.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43140945/",
+   "fiche": "fiches/43140945.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43141081",
+   "type": "article",
+   "titre": "Pressure-dependent retinal damage in rat ischemia-reperfusion model: functional, morphological, and oxidative stress-related gene expression analysis.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43141081/",
+   "fiche": "fiches/43141081.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43142514",
+   "type": "article",
+   "titre": "24-hour movement behaviour adherence and the incidence of glaucoma: The SUN Study.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43142514/",
+   "fiche": "fiches/43142514.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43143109",
+   "type": "article",
+   "titre": "Structure-function correlation of virtual reality perimetry and standard automated perimetry with macular OCT in glaucoma.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43143109/",
+   "fiche": "fiches/43143109.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43143271",
+   "type": "article",
+   "titre": "Extracellular Vesicles in Retinal Diseases: Pathogenesis, Diagnostic Biomarkers, and Therapeutic Applications.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43143271/",
+   "fiche": "fiches/43143271.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43144795",
+   "type": "article",
+   "titre": "Nlgn1 upregulation parallels neurite outgrowth during Ascl1/Atoh1-mediated reprogramming of mouse Müller cells into RGC-like cells.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43144795/",
+   "fiche": "fiches/43144795.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43145110",
+   "type": "article",
+   "titre": "rhNGF shows neuroprotective efficacy by counteracting oxidative stress and neuroinflammation in a glaucoma mouse model.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43145110/",
+   "fiche": "fiches/43145110.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  },
+  {
+   "id": "PMID:43145500",
+   "type": "article",
+   "titre": "Celastrol attenuates postoperative filtering bleb scarring through the modulation of p38-MK2 signaling in glaucoma filtration surgery.",
+   "lien": "https://pubmed.ncbi.nlm.nih.gov/43145500/",
+   "fiche": "fiches/43145500.html",
+   "score": 1,
+   "raisons": [
+    "article de la semaine"
+   ]
+  }
+ ]
+}
